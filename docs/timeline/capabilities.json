@@ -310,6 +310,19 @@
       "spec": "drosera/docs/capabilities/CAP-19-skill-safety-scan.md"
     },
     {
+      "id": "CAP-20",
+      "title": "User-created agent definition",
+      "lead": "seed",
+      "touches": [
+        "bloom"
+      ],
+      "horizon": "next",
+      "milestone": "M3",
+      "cliPhase": null,
+      "dependsOn": [],
+      "spec": "seed/docs/capabilities/CAP-20-agent-definition.md"
+    },
+    {
       "id": "CAP-21",
       "title": "The autonomy policy record",
       "lead": "seed",
