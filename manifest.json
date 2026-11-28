@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T22:42:18.950Z",
+  "generatedAt": "2026-11-28T23:12:18.889Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -541,8 +541,8 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "d5b74278224d7c2dd0584568f939513b9cca43c6",
-      "syncedAt": "2026-11-28T22:42:18.944Z",
+      "head": "beb188bdf53026e5a1f92395181e99a905f860a9",
+      "syncedAt": "2026-11-28T23:12:18.884Z",
       "files": [
         {
           "path": "README.md",
@@ -551,8 +551,8 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "85804282096ba79e94866607bf6b23902afce2c6b3bc28d0018ed6bd1d7454eb",
-          "bytes": 5285
+          "sha256": "69214eaf6334ecabfd3db416c1109e8d7f1532a4758e403fa9c0104f034d97d9",
+          "bytes": 5528
         },
         {
           "path": "docs/adr/0002-family-peer-imports.md",
