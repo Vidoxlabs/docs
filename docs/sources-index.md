@@ -11,7 +11,7 @@ This index is written by the sync run. Each repository below is copied verbatim 
 | [drosera](https://github.com/Vidoxlabs/drosera) | `34c5c29` | 2026-11-24 | 14 |
 | [trellis](https://github.com/Vidoxlabs/trellis) | `76d59fb` | 2026-11-24 | 21 |
 | [bloom](https://github.com/Vidoxlabs/bloom) | `064e18b` | 2026-11-28 | 21 |
-| [vivarium](https://github.com/Vidoxlabs/vivarium) | `7a37bcf` | 2026-11-27 | 18 |
+| [vivarium](https://github.com/Vidoxlabs/vivarium) | `34a48de` | 2026-11-28 | 19 |
 | [videsign](https://github.com/Vidoxlabs/videsign) | `08f6660` | 2026-11-28 | 3 |
 
-Run: 2026-11-28T19:42:22.644Z
+Run: 2026-11-28T19:55:42.404Z
