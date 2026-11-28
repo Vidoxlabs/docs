@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T19:55:42.404Z",
+  "generatedAt": "2026-11-28T20:12:21.796Z",
   "sources": {
     "seed": {
       "name": "seed",
-      "head": "287ba6a65175e026b19e44f3c1a94e39a9b1f105",
-      "syncedAt": "2026-11-28T19:42:22.642Z",
+      "head": "ecabdb9c6aa8e0692e37aba5ae05de83e11f89af",
+      "syncedAt": "2026-11-28T20:12:21.569Z",
       "files": [
         {
           "path": "README.md",
@@ -14,8 +14,8 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "9973801b13c8672282844b0d8579c2545cb2c323f222fc77f2bd464f13c39a51",
-          "bytes": 1530
+          "sha256": "5495f2cf5be61f809e19197ed2acb18f9db4904fe33d6576c6f30f690204b876",
+          "bytes": 1885
         },
         {
           "path": "docs/adr/0001-contingency-evidence-for-the-first-agent-definition-slice.md",
@@ -73,14 +73,19 @@
           "bytes": 11067
         },
         {
+          "path": "docs/capabilities/CAP-21-autonomy-policy.md",
+          "sha256": "e114a3702b021628e2469fe6e4f94d7686cbe2bf0df972ace00b3274b004728f",
+          "bytes": 5897
+        },
+        {
           "path": "docs/capabilities/README.md",
           "sha256": "d4e20feff9c91ab0faa427fc179dca26b4de77450cb3cc0a1547ea8187017255",
           "bytes": 545
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "df70650fdd754c5b8b78aaff8d9d15f570e94b832b000649b8b07c3b4173b79c",
-          "bytes": 11931
+          "sha256": "219c784f034fe10525fa460e82172cf631d029a21009e37ffeaa6f6522f5b9b4",
+          "bytes": 12667
         },
         {
           "path": "docs/charter.md",
@@ -89,8 +94,13 @@
         },
         {
           "path": "docs/contracts/agent-definition.md",
-          "sha256": "e081ba08a11e36728ec634b555d7863d3357d0734892eef2b8704f242a45cc9b",
-          "bytes": 11417
+          "sha256": "3d09adc97418fc72a25b1077b68a847484ae4408814a2a7ef91c879f55d411e3",
+          "bytes": 11661
+        },
+        {
+          "path": "docs/contracts/autonomy-policy.md",
+          "sha256": "527526a3f1fcb9c6d6140e34cfb699bf93062c8e68bb4848d259c4d57126ff85",
+          "bytes": 5756
         },
         {
           "path": "docs/contracts/provider.md",
@@ -124,8 +134,8 @@
         },
         {
           "path": "docs/roadmap.md",
-          "sha256": "f3998669bccc938f30761adae3d4f1bb849187b203fb7bb668c377e6e0c0f2d4",
-          "bytes": 3870
+          "sha256": "c632ecb2852e2c8292fd0313959a15511a10ab72afd14917952db1a761ffbbec",
+          "bytes": 4224
         }
       ]
     },
@@ -531,18 +541,18 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "064e18b2d868648c48bde32c65f7d07c59968ccd",
-      "syncedAt": "2026-11-28T00:36:06.203Z",
+      "head": "fddf4d11e9ef3d148d1db42c7cdf9064a1e4845b",
+      "syncedAt": "2026-11-28T20:12:21.791Z",
       "files": [
         {
           "path": "README.md",
-          "sha256": "cef23c2ac3599ec720fc9b5ba714ce5f4ed08b17779e3c410e3871ab27ef5f80",
-          "bytes": 10933
+          "sha256": "70ea9fadc3d2d1472c6745f37bf59daf6a67b1f4650725b8f627b903cb309a68",
+          "bytes": 11758
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "9c1360b8b1529588fa2773e4a147a89afa9c246148a175467b944f16ecc8d788",
-          "bytes": 2891
+          "sha256": "ef536e99951a1bfece6531662cde92ffdd455777a6a2e89e672eab7799a44f43",
+          "bytes": 3322
         },
         {
           "path": "docs/adr/0002-family-peer-imports.md",
@@ -605,14 +615,19 @@
           "bytes": 6117
         },
         {
+          "path": "docs/capabilities/CAP-22-first-run-setup.md",
+          "sha256": "2f5b10dcf48ce5e4a6be046de7500f188012bda0f4d435521c8fd2ed62c9b5eb",
+          "bytes": 7614
+        },
+        {
           "path": "docs/capabilities/README.md",
           "sha256": "731c3b328fd6a8fc2a7fa92483043170ea875eceb46d8bc4f8e0a9ea0d3e8d0d",
           "bytes": 655
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "ec084ac999c6cf6a0051e1d8dd33aa0710db02ef65057730500d11b8db55be0a",
-          "bytes": 14858
+          "sha256": "f7a8492eb6d08980a6757652eae51762748657c907c338f43d2356ce25244676",
+          "bytes": 16200
         },
         {
           "path": "docs/live-test.md",
