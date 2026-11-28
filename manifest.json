@@ -1,26 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T00:36:06.633Z",
+  "generatedAt": "2026-11-28T19:42:22.644Z",
   "sources": {
     "seed": {
       "name": "seed",
-      "head": "cfe08d6a6ef858b07adf855904215ce604be8932",
-      "syncedAt": "2026-11-28T00:36:05.707Z",
+      "head": "287ba6a65175e026b19e44f3c1a94e39a9b1f105",
+      "syncedAt": "2026-11-28T19:42:22.642Z",
       "files": [
         {
           "path": "README.md",
-          "sha256": "5e9125abcfc0af87baa806ea8c3a608348b2b0adfff8310ae0a46f9e625d22a2",
-          "bytes": 5037
+          "sha256": "e9f06a507583488d29fc503a8c01bac55901eec177750de40259b1c43bfc7628",
+          "bytes": 5420
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "d309216ef1f08dee36d52056ca3d4e22659ce28a09876a7dbd97bb084681544d",
-          "bytes": 1209
+          "sha256": "9973801b13c8672282844b0d8579c2545cb2c323f222fc77f2bd464f13c39a51",
+          "bytes": 1530
+        },
+        {
+          "path": "docs/adr/0001-contingency-evidence-for-the-first-agent-definition-slice.md",
+          "sha256": "c06cae54d3f4c15a3974544675a8f433071b0b9f0ce8ecb7dba1a0f1cbf3abb9",
+          "bytes": 5042
         },
         {
           "path": "docs/adr/README.md",
-          "sha256": "7101692445b13a44366d502e111de144d117dc5178a6b595c094982601850474",
-          "bytes": 547
+          "sha256": "1b09bbe8b0a9ef0671d00d51b85a0b5168d58a06c92d43ec111afe4c0ba0d6f7",
+          "bytes": 716
         },
         {
           "path": "docs/architecture.md",
@@ -63,19 +68,29 @@
           "bytes": 6002
         },
         {
+          "path": "docs/capabilities/CAP-20-agent-definition.md",
+          "sha256": "7bd169b433703941bbdf07b5bcba3de3a5906f4b868a3edfb7ad683cb19a6057",
+          "bytes": 11067
+        },
+        {
           "path": "docs/capabilities/README.md",
           "sha256": "d4e20feff9c91ab0faa427fc179dca26b4de77450cb3cc0a1547ea8187017255",
           "bytes": 545
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "2d3bbe1bfcdd6972ad0a2a10bf600f3b6aeef4d70325a4340be7d422d37e27a9",
-          "bytes": 10784
+          "sha256": "df70650fdd754c5b8b78aaff8d9d15f570e94b832b000649b8b07c3b4173b79c",
+          "bytes": 11931
         },
         {
           "path": "docs/charter.md",
           "sha256": "b1dcd0954e1c86ea424d46cd0b2130587c490c49ebe00e059cd2cb7fee08cfba",
           "bytes": 2636
+        },
+        {
+          "path": "docs/contracts/agent-definition.md",
+          "sha256": "e081ba08a11e36728ec634b555d7863d3357d0734892eef2b8704f242a45cc9b",
+          "bytes": 11417
         },
         {
           "path": "docs/contracts/provider.md",
@@ -93,14 +108,24 @@
           "bytes": 9508
         },
         {
+          "path": "docs/evidence/README.md",
+          "sha256": "91e4033c5af5a493120370f06f724154a57c7ba8ec47911feda77eb4f0f50431",
+          "bytes": 998
+        },
+        {
+          "path": "docs/evidence/cap-20-1-contingency.json",
+          "sha256": "b3e995ab7e056a1e0150f4724180eb9ff48b208ec702a781a9ee3fe82478a88f",
+          "bytes": 24932
+        },
+        {
           "path": "docs/lexicon.md",
           "sha256": "c9c8ca32eeda28b25dbe5bbcc3a1532199fd4936dcd1d8a22b34cf31d5bbd0d4",
           "bytes": 4728
         },
         {
           "path": "docs/roadmap.md",
-          "sha256": "bd793c871a7557412018a2e4c770a069a136f443a1c2387e79448bfa7fe1d4b5",
-          "bytes": 3562
+          "sha256": "f3998669bccc938f30761adae3d4f1bb849187b203fb7bb668c377e6e0c0f2d4",
+          "bytes": 3870
         }
       ]
     },
