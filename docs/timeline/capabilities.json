@@ -316,8 +316,8 @@
       "touches": [
         "bloom"
       ],
-      "horizon": "now",
-      "milestone": "M2",
+      "horizon": "next",
+      "milestone": "M3",
       "cliPhase": null,
       "dependsOn": [],
       "spec": "seed/docs/capabilities/CAP-20-agent-definition.md"
