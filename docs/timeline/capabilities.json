@@ -308,6 +308,37 @@
       "cliPhase": null,
       "dependsOn": [],
       "spec": "drosera/docs/capabilities/CAP-19-skill-safety-scan.md"
+    },
+    {
+      "id": "CAP-21",
+      "title": "The autonomy policy record",
+      "lead": "seed",
+      "touches": [
+        "bloom"
+      ],
+      "horizon": "next",
+      "milestone": "M3",
+      "cliPhase": null,
+      "dependsOn": [
+        "CAP-20"
+      ],
+      "spec": "seed/docs/capabilities/CAP-21-autonomy-policy.md"
+    },
+    {
+      "id": "CAP-22",
+      "title": "First-run setup in the terminal",
+      "lead": "bloom",
+      "touches": [
+        "seed"
+      ],
+      "horizon": "now",
+      "milestone": "M3",
+      "cliPhase": "P2",
+      "dependsOn": [
+        "CAP-20",
+        "CAP-21"
+      ],
+      "spec": "bloom/docs/capabilities/CAP-22-first-run-setup.md"
     }
   ]
 }
