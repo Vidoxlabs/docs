@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T23:12:18.889Z",
+  "generatedAt": "2026-11-28T23:42:18.663Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -541,8 +541,8 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "beb188bdf53026e5a1f92395181e99a905f860a9",
-      "syncedAt": "2026-11-28T23:12:18.884Z",
+      "head": "75dfb85c55fe557340784ed7d2a0fe22ca1153c9",
+      "syncedAt": "2026-11-28T23:42:18.659Z",
       "files": [
         {
           "path": "README.md",
