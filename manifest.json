@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T21:12:25.238Z",
+  "generatedAt": "2026-11-28T21:42:20.270Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -680,8 +680,8 @@
     },
     "vivarium": {
       "name": "vivarium",
-      "head": "34a48deb232c3c4267cc1d303bc2ef348e057914",
-      "syncedAt": "2026-11-28T19:55:42.400Z",
+      "head": "ffb1ef32a686ff3f31794d37a6745c4f8a64418f",
+      "syncedAt": "2026-11-28T21:42:20.265Z",
       "files": [
         {
           "path": "AGENTS.md",
@@ -690,8 +690,8 @@
         },
         {
           "path": "README.md",
-          "sha256": "92db9d32ef8d055e690743ae68286c90bec9fb0f1237a2a11d8ff92703868f37",
-          "bytes": 9701
+          "sha256": "effe726a462fc7156b6b0ef866e127dadc887b1a72a7f65c87cf02aed4efd7f3",
+          "bytes": 10425
         },
         {
           "path": "docs/adr/0001-umbrella-with-submodules.md",
@@ -730,13 +730,13 @@
         },
         {
           "path": "docs/docs-timeline.md",
-          "sha256": "2c613af4f2de9b51afab41c396d058aef68d4b72eea7a71ee99c091eac3e99ab",
-          "bytes": 4399
+          "sha256": "27ca5a3436d294f3a172f0e4775806652bfbc35c19fdea14ac4fefacb998d3fd",
+          "bytes": 5493
         },
         {
           "path": "docs/operability.md",
-          "sha256": "b5abe67d90d243d8f864ecccaab42dc18553b0bc57c334e4c72ec726040a9855",
-          "bytes": 4351
+          "sha256": "eab65d8897a239ced1e7566fd3d26e17cc1526deb7acd16f6798c492e4bf3b41",
+          "bytes": 4600
         },
         {
           "path": "docs/product/context-access.md",
@@ -745,8 +745,8 @@
         },
         {
           "path": "docs/product/first-run-setup.md",
-          "sha256": "1e1e4a20d2cb925d5f8c6ed2498154ebe6d583518a47d381f3211615cc195784",
-          "bytes": 8028
+          "sha256": "10cdf8d7d3c35ada58562231bc99daee5e806d84f72f42604a852570519f73b2",
+          "bytes": 8349
         },
         {
           "path": "docs/product/model-access.md",
@@ -760,17 +760,17 @@
         },
         {
           "path": "docs/roadmap/advanced-system-plan.md",
-          "sha256": "52d463ce20a0b68448cd1468b371ca626a9a68daaf6e952c6eb10b0a9aa356de",
-          "bytes": 17372
+          "sha256": "4b0f54e570c88cab0ae534bd315f5b42c5ce3d693b7437bbb6b2f7281bb5ec7b",
+          "bytes": 17384
         },
         {
           "path": "docs/roadmap/system-work.md",
-          "sha256": "96c5fde0d51578b4b8b35b9fe5990a851cd9c5028c225ad297cae0f33705fcfe",
-          "bytes": 5796
+          "sha256": "1a71ea664df6bfdf48b9e325a0a5f504133f88980162137846ce105697b23d51",
+          "bytes": 5940
         },
         {
           "path": "docs/system-map.md",
-          "sha256": "84bf3648ebc21a0085933734a47cd03ec60ea5a20e0f02389442afdcc9365eb1",
+          "sha256": "4b325a780e6be0bce8fad6e8e33f90fa7d9d18751df2b935fbf265bee237dfb2",
           "bytes": 3105
         },
         {
