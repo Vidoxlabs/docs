@@ -20,7 +20,7 @@ The family spans eight public repositories (`docs`, `seed`, `capillary`, `myosot
 - Establishes the canonical hub timeline under `docs/timeline/`:
   - `docs/timeline/README.md`: usage guide, agent read order, and continual integration workflow.
   - `docs/timeline/roadmap.md`: milestones `M0` to `M9` across `Now`, `Next`, and `Later`, mapped onto Bloom CLI phases `P1` to `P6`.
-  - `docs/timeline/capabilities.json`: machine-readable catalog of all 19 capabilities (`CAP-01` to `CAP-19`) with `id`, `title`, `lead`, `touches`, `horizon`, `milestone`, `cliPhase`, `dependsOn` (allowing `CAP-NN` and `CAP-NN.k`), and `spec`.
+  - `docs/timeline/capabilities.json`: machine-readable catalog of all 20 capabilities (`CAP-01` to `CAP-20`) with `id`, `title`, `lead`, `touches`, `horizon`, `milestone`, `cliPhase`, `dependsOn` (allowing `CAP-NN` and `CAP-NN.k`), and `spec`.
   - `docs/timeline/ledger.md`: human-readable capability status table (`# Capability ledger`, hand-maintained until `CAP-02` lands, generated afterward as a pure function of `capabilities.json` and lead entries).
   - `docs/timeline/decisions.md`: owner decision log format (`D-YYYYMMDD-NN`) and reference table of pending owner rulings (`D1` to `D14`).
   - `docs/timeline/agent-guide.md`: nine-step per-slice working loop, per-repository index rules (`milestone` on every slice, `lead` vs `touches` slice/spec scope, `prs` as `"<repo>#<n>"`, full 40-character squash SHAs in `commits`), status/claim fixed pairing rules, and hard governance constraints.
@@ -53,9 +53,9 @@ The family spans eight public repositories (`docs`, `seed`, `capillary`, `myosot
 
 ## Acceptance tests
 
-- `timeline-catalog-valid`: `docs/timeline/capabilities.json` parses cleanly, declares `version: 1`, holds 19 unique capabilities `CAP-01`..`CAP-19` with valid horizons (`now`, `next`, `later`), and forms an acyclic dependency graph where every dependency's milestone is less than or equal to the dependent's milestone.
+- `timeline-catalog-valid`: `docs/timeline/capabilities.json` parses cleanly, declares `version: 1`, holds 20 unique capabilities `CAP-01`..`CAP-20` with valid horizons (`now`, `next`, `later`), and forms an acyclic dependency graph where every dependency's milestone is less than or equal to the dependent's milestone.
 - `cross-repo-ledger-consistent`: all eight `docs/capabilities/index.json` files parse cleanly, match `capabilities.json` lead/touches assignments 1-to-1, carry `milestone` on every slice, follow `lead` vs `touches` slice/spec rules, use valid status/claim pairs, and resolve every `spec` and `contracts[]` file on disk.
-- `spec-template-conformance`: all 19 capability specs contain the exact 12 sections in order, separate `### Tool IDs` and `### Events` tables, and valid tool IDs under `seed` grammar and `drosera` face rules.
+- `spec-template-conformance`: all 20 capability specs contain the exact 12 sections in order, separate `### Tool IDs` and `### Events` tables, and valid tool IDs under `seed` grammar and `drosera` face rules.
 - `public-hygiene-clean`: zero YAML frontmatter, zero em-dashes, zero `@`-prefixed strings, zero private addresses/paths/credentials, and zero internal story or persona names appear in any committed timeline artifact.
 
 ## Slices
@@ -98,3 +98,4 @@ None yet (`CAP-01.1` scaffold PR in progress across the eight repositories; `npm
 
 - `2026-11-23`: Initial `CAP-01` specification drafted and Phase 0 scaffold prepared across `docs` and the seven sibling repositories (`CAP-01.1`).
 - `2026-11-23`: Review updates: align canonical `D1` to `D14` decision references, record full `CAP-01.1` to `CAP-01.8` slice entries with milestones and `prs: ["docs#1"]`, and document updated changelog, `spec`/`slices`, and `dependsOn` conventions (`CAP-01.1`).
+- `2026-11-28`: Register `CAP-20` (user-created agent definition, lead `seed`) in the catalog, ledger, and roadmap, and count 20 capabilities in the catalog and its acceptance tests (`CAP-01.1`, docs#11).

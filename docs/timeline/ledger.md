@@ -23,3 +23,4 @@ Hand-maintained until CAP-02 lands; generated afterward.
 | `CAP-17` | Sandbox scopes | `seed` | `bloom` | `later` | `M9` | none | `proposed` | `planned` | `seed/docs/capabilities/CAP-17-sandbox-scopes.md` |
 | `CAP-18` | Symbol outline for packed context | `capillary` | `drosera`, `bloom` | `later` | `M8` | none | `proposed` | `planned` | `capillary/docs/capabilities/CAP-18-symbol-outline-packed-context.md` |
 | `CAP-19` | Skill safety scan | `drosera` | `trellis` | `later` | `M9` | none | `proposed` | `planned` | `drosera/docs/capabilities/CAP-19-skill-safety-scan.md` |
+| `CAP-20` | User-created agent definition | `seed` | `bloom` | `now` | `M2` | none | `proposed` | `planned` | `seed/docs/capabilities/CAP-20-agent-definition.md` |

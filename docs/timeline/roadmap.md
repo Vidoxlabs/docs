@@ -2,7 +2,7 @@
 
 Dates are not promised; milestones land when their tests land.
 
-This roadmap organizes family capabilities (`CAP-01` through `CAP-19`) across horizons (`Now`, `Next`, `Later`) and maps Bloom's terminal and workspace delivery phases (`P1` through `P6`) onto shared milestones (`M0` through `M9`). No item here implies shipped code until its claim label (`implemented` or `observed`) and test receipts are on record in the owning repository.
+This roadmap organizes family capabilities (`CAP-01` through `CAP-20`) across horizons (`Now`, `Next`, `Later`) and maps Bloom's terminal and workspace delivery phases (`P1` through `P6`) onto shared milestones (`M0` through `M9`). No item here implies shipped code until its claim label (`implemented` or `observed`) and test receipts are on record in the owning repository.
 
 ## Horizons and milestones
 
@@ -12,7 +12,7 @@ This roadmap organizes family capabilities (`CAP-01` through `CAP-19`) across ho
 | --- | --- | --- | --- | --- | --- |
 | `M0` | Docs timeline scaffold | none | none | `CAP-01` | Cross-repo timeline docs, ledger indexes, and capability specs across all 8 repositories. Pending owner ruling on timeline structure (`D13`). |
 | `M1` | Terminal shell | `P1` (open PR #1 in `bloom`) | `M0` | none new in ledger | Existing `P1` terminal shell work in `bloom` is recorded in the ledger when PR #1 merges (`D13`, pending owner ruling). |
-| `M2` | Agent loop and typed tools | `P2` (plus `CAP-05` library slices) | `M0`, `M1` | `CAP-02`, `CAP-03`, `CAP-04`, `CAP-05` (library slices) | Adds automated docs freshness checks (`CAP-02`), typed tool schemas (`CAP-03`), workspace tools and coding loop (`CAP-04`), and `capillary`/`drosera` packer library slices (`CAP-05.1` to `CAP-05.4`). Pending owner ruling on `P2` tool IDs (`D12`), `CAP-02.1` grammar source (`D3`), `CAP-03` validator home (`D4`), `CAP-05` packer options (`D5`, `D6`, `D9`, `D10`), and `CAP-02` slice split (`D14`). |
+| `M2` | Agent loop and typed tools | `P2` (plus `CAP-05` library slices) | `M0`, `M1` | `CAP-02`, `CAP-03`, `CAP-04`, `CAP-05` (library slices), `CAP-20` | Adds automated docs freshness checks (`CAP-02`), typed tool schemas (`CAP-03`), workspace tools and coding loop (`CAP-04`), `capillary`/`drosera` packer library slices (`CAP-05.1` to `CAP-05.4`), and the user-created agent definition record in `seed` (`CAP-20`, no CLI phase; `vivarium` system-work slice `S1`). Pending owner ruling on `P2` tool IDs (`D12`), `CAP-02.1` grammar source (`D3`), `CAP-03` validator home (`D4`), `CAP-05` packer options (`D5`, `D6`, `D9`, `D10`), and `CAP-02` slice split (`D14`). |
 
 ### Next (M3 to M6)
 

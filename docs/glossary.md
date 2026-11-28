@@ -27,7 +27,7 @@ Public repositories use only two naming forms: proper nouns for the public repos
 
 ## Timeline and harness terms
 
-- **`capability`**: A tracked unit of family behavior (`CAP-01` to `CAP-19`) with one lead repository, optional touched repositories, an acceptance specification, and ordered slices.
+- **`capability`**: A tracked unit of family behavior (`CAP-01` to `CAP-20`) with one lead repository, optional touched repositories, an acceptance specification, and ordered slices.
 - **`ledger`**: The capability status table in [docs/timeline/ledger.md](timeline/ledger.md) backed by [docs/timeline/capabilities.json](timeline/capabilities.json) and each repository's `docs/capabilities/index.json`.
 - **`milestone`**: A numbered delivery checkpoint (`M0` to `M9`) grouping capabilities that ship together when their tests land.
 - **`horizon`**: Planning bucket for milestones and capabilities: `now` (`M0` to `M2`), `next` (`M3` to `M6`), or `later` (`M7` to `M9`).

@@ -65,12 +65,13 @@
       ],
       "tests": [],
       "prs": [
-        "docs#1"
+        "docs#1",
+        "docs#11"
       ],
       "commits": [],
       "adr": [],
       "decision": null,
-      "updated": "2026-11-23"
+      "updated": "2026-11-28"
     },
     {
       "id": "CAP-02",
