@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T07:12:19.439Z",
+  "generatedAt": "2026-11-29T07:42:19.416Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -541,18 +541,18 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "45ccf2fe7b4b4523ffa41641f46611ff0dc5d94a",
-      "syncedAt": "2026-11-29T07:12:19.434Z",
+      "head": "c1e4365c8d20381c7ef49e5b0394f957dd782bac",
+      "syncedAt": "2026-11-29T07:42:19.279Z",
       "files": [
         {
           "path": "README.md",
-          "sha256": "2421b12a4fccf4dbbc0d39c0cfb1e4c7995361ca1ce9406ce48935d360f40c7f",
-          "bytes": 13626
+          "sha256": "896d64c0ce3378e7529a3a0fac7643fd6a30b446abdb4201cd6f96cf0069ce6c",
+          "bytes": 14017
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "3753b610b7b320b988e42c82d1ae10d53636a77dfc7fe720736abfcdc5ee7371",
-          "bytes": 6787
+          "sha256": "0f92e40ab77c4d132ee49b087cf49a015fce3d8d91dbf9f1ee840d66d242042f",
+          "bytes": 7835
         },
         {
           "path": "docs/adr/0002-family-peer-imports.md",
@@ -616,8 +616,8 @@
         },
         {
           "path": "docs/capabilities/CAP-22-first-run-setup.md",
-          "sha256": "d65e33922e956858e5f243bfd6f08c7ec7b4777b4ad0cba4279eb6beaf89c144",
-          "bytes": 15481
+          "sha256": "89302c2de8814ca20239f2ed26fbd41e5a795a702f853654343dd4de2bb1ab12",
+          "bytes": 16886
         },
         {
           "path": "docs/capabilities/README.md",
@@ -626,8 +626,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "6a87064cff822ec56ae2702d8d7438fb954a4297fd18abde09a384d42880fda3",
-          "bytes": 17111
+          "sha256": "3266d919c885948b6b2e3cacc07b0d7508ae1ffb977751eab2ac96f8fca968f5",
+          "bytes": 17402
         },
         {
           "path": "docs/live-test.md",
@@ -680,8 +680,8 @@
     },
     "vivarium": {
       "name": "vivarium",
-      "head": "ffb1ef32a686ff3f31794d37a6745c4f8a64418f",
-      "syncedAt": "2026-11-28T21:42:20.265Z",
+      "head": "ec1260e022a3803017365c9fb337b10e7675aa30",
+      "syncedAt": "2026-11-29T07:42:19.411Z",
       "files": [
         {
           "path": "AGENTS.md",
@@ -690,7 +690,7 @@
         },
         {
           "path": "README.md",
-          "sha256": "effe726a462fc7156b6b0ef866e127dadc887b1a72a7f65c87cf02aed4efd7f3",
+          "sha256": "82a59a5f081eaa77146a435737e27d061bea06020101ea58cb456203d4b285c6",
           "bytes": 10425
         },
         {
@@ -735,8 +735,8 @@
         },
         {
           "path": "docs/operability.md",
-          "sha256": "eab65d8897a239ced1e7566fd3d26e17cc1526deb7acd16f6798c492e4bf3b41",
-          "bytes": 4600
+          "sha256": "f07afbe9e74a1b1edd1ce0aca1e47fb77f613ef8cc1931b17c3e8d32a30f50e2",
+          "bytes": 4674
         },
         {
           "path": "docs/product/context-access.md",
@@ -770,8 +770,8 @@
         },
         {
           "path": "docs/system-map.md",
-          "sha256": "4b325a780e6be0bce8fad6e8e33f90fa7d9d18751df2b935fbf265bee237dfb2",
-          "bytes": 3105
+          "sha256": "b11f285220d95ed5a00b1fd5a791c3f6983f52d844d9d2733fad209d5cccbc41",
+          "bytes": 2462
         },
         {
           "path": "docs/vision/design-brief.md",
