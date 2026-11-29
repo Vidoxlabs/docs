@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T07:42:19.416Z",
+  "generatedAt": "2026-11-29T08:12:21.121Z",
   "sources": {
     "seed": {
       "name": "seed",
-      "head": "3308eb64d10d389837ee113c9dbfb0606206cb29",
-      "syncedAt": "2026-11-29T05:42:19.785Z",
+      "head": "ae853c3888fc7bb781843121b6685c94f41c336e",
+      "syncedAt": "2026-11-29T08:12:20.760Z",
       "files": [
         {
           "path": "README.md",
@@ -541,8 +541,8 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "c1e4365c8d20381c7ef49e5b0394f957dd782bac",
-      "syncedAt": "2026-11-29T07:42:19.279Z",
+      "head": "69a410029397b7646f6eda853e0d5ed1ab559061",
+      "syncedAt": "2026-11-29T08:12:20.977Z",
       "files": [
         {
           "path": "README.md",
@@ -680,23 +680,23 @@
     },
     "vivarium": {
       "name": "vivarium",
-      "head": "ec1260e022a3803017365c9fb337b10e7675aa30",
-      "syncedAt": "2026-11-29T07:42:19.411Z",
+      "head": "a3554aaf12454c465ba13a4169ec0e0e8bbf2e01",
+      "syncedAt": "2026-11-29T08:12:21.113Z",
       "files": [
         {
           "path": "AGENTS.md",
-          "sha256": "c238b8dabe4e57b21a734e8c03109c8edc7eb0f2da57313e0270fd4f417bd354",
-          "bytes": 6151
+          "sha256": "03cdc8892f6db0787630b0c15df3ff8fcc28992e2f061f32ef9b171e99acd68d",
+          "bytes": 6284
         },
         {
           "path": "README.md",
-          "sha256": "82a59a5f081eaa77146a435737e27d061bea06020101ea58cb456203d4b285c6",
-          "bytes": 10425
+          "sha256": "61e93a87f7a91c337ec0ff371e3943b9a8d057af14cd092cd7830eb94bdfe2c8",
+          "bytes": 10567
         },
         {
           "path": "docs/adr/0001-umbrella-with-submodules.md",
-          "sha256": "d22c0cc11add315ab042fd1c902f7ab1a260ee4a05d825d365985995b00dc7cb",
-          "bytes": 4758
+          "sha256": "5914d5e72d9df65440be66c8c3de46a7a720d4e3846fdafd1008edbef7cc75b5",
+          "bytes": 4764
         },
         {
           "path": "docs/adr/0002-internal-agents-use-the-public-setup.md",
@@ -735,8 +735,8 @@
         },
         {
           "path": "docs/operability.md",
-          "sha256": "f07afbe9e74a1b1edd1ce0aca1e47fb77f613ef8cc1931b17c3e8d32a30f50e2",
-          "bytes": 4674
+          "sha256": "5ac3d1abc38783a40826d945e1a154e96cf13f19d2e24a798ea319ecf2b1ddf8",
+          "bytes": 5048
         },
         {
           "path": "docs/product/context-access.md",
@@ -745,8 +745,8 @@
         },
         {
           "path": "docs/product/first-run-setup.md",
-          "sha256": "10cdf8d7d3c35ada58562231bc99daee5e806d84f72f42604a852570519f73b2",
-          "bytes": 8349
+          "sha256": "b12e766c94518f07a24edf7f4eef6454b07c63672db78fb044c574dcf88c47ae",
+          "bytes": 8440
         },
         {
           "path": "docs/product/model-access.md",
@@ -755,18 +755,18 @@
         },
         {
           "path": "docs/product/naming.md",
-          "sha256": "4190288fc8e6f80464ec34ab26b2b9c846cdffb77d9451d973901e63c67caf44",
-          "bytes": 2696
+          "sha256": "dd15122cc45795e68cc94e90b609036ce722c8abeb4209401da0e62993a1778d",
+          "bytes": 2648
         },
         {
           "path": "docs/roadmap/advanced-system-plan.md",
-          "sha256": "4b0f54e570c88cab0ae534bd315f5b42c5ce3d693b7437bbb6b2f7281bb5ec7b",
-          "bytes": 17384
+          "sha256": "0e7a590b4e4422bf1420d052e401b78780e23e9fb3e9e707bdea99ee4ef467b8",
+          "bytes": 17352
         },
         {
           "path": "docs/roadmap/system-work.md",
-          "sha256": "1a71ea664df6bfdf48b9e325a0a5f504133f88980162137846ce105697b23d51",
-          "bytes": 5940
+          "sha256": "37c1f357e1938dc90f487e0875884addfd89060b6299d633652a5f27eb1368a3",
+          "bytes": 5946
         },
         {
           "path": "docs/system-map.md",
