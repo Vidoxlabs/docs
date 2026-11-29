@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T00:12:20.144Z",
+  "generatedAt": "2026-11-29T05:42:19.789Z",
   "sources": {
     "seed": {
       "name": "seed",
-      "head": "ecabdb9c6aa8e0692e37aba5ae05de83e11f89af",
-      "syncedAt": "2026-11-28T20:12:21.569Z",
+      "head": "3308eb64d10d389837ee113c9dbfb0606206cb29",
+      "syncedAt": "2026-11-29T05:42:19.785Z",
       "files": [
         {
           "path": "README.md",
@@ -14,8 +14,8 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "5495f2cf5be61f809e19197ed2acb18f9db4904fe33d6576c6f30f690204b876",
-          "bytes": 1885
+          "sha256": "afa9a25445c830f4c6e0aace122a6d7cb606300224a888d1672fa48521d687f0",
+          "bytes": 2034
         },
         {
           "path": "docs/adr/0001-contingency-evidence-for-the-first-agent-definition-slice.md",
@@ -74,8 +74,8 @@
         },
         {
           "path": "docs/capabilities/CAP-21-autonomy-policy.md",
-          "sha256": "e114a3702b021628e2469fe6e4f94d7686cbe2bf0df972ace00b3274b004728f",
-          "bytes": 5897
+          "sha256": "0547bcb29df6297932aa9c31c1d2e2cd8ff382f9f9161b87e074d6e6efe1e016",
+          "bytes": 6365
         },
         {
           "path": "docs/capabilities/README.md",
@@ -84,8 +84,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "219c784f034fe10525fa460e82172cf631d029a21009e37ffeaa6f6522f5b9b4",
-          "bytes": 12667
+          "sha256": "8a4b318ac61f558142ad2448be61ea229304f9e9bfd6de45da4de972e4cd446f",
+          "bytes": 12680
         },
         {
           "path": "docs/charter.md",
@@ -99,8 +99,8 @@
         },
         {
           "path": "docs/contracts/autonomy-policy.md",
-          "sha256": "527526a3f1fcb9c6d6140e34cfb699bf93062c8e68bb4848d259c4d57126ff85",
-          "bytes": 5756
+          "sha256": "2038201faa970466ea649847b81dcc49d725806d07c2b8ca01ca3948164d43b3",
+          "bytes": 6061
         },
         {
           "path": "docs/contracts/provider.md",
