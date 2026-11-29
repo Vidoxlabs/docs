@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T09:10:46.665Z",
+  "generatedAt": "2026-11-29T19:42:16.289Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -680,8 +680,8 @@
     },
     "vivarium": {
       "name": "vivarium",
-      "head": "14e3079f1ad0809e43fe2bdb34f873fa39bd1d07",
-      "syncedAt": "2026-11-29T09:10:46.650Z",
+      "head": "304f6ccec5f77de92dcf1319ce880a3ad225ae49",
+      "syncedAt": "2026-11-29T19:42:16.284Z",
       "files": [
         {
           "path": "AGENTS.md",
@@ -730,8 +730,8 @@
         },
         {
           "path": "docs/docs-timeline.md",
-          "sha256": "9a2565fc87a8c4becda62338bb16f232b80ada33551c8ca12c374333172e9666",
-          "bytes": 6100
+          "sha256": "ae5ee4dbcc93e912d9633a87c1fb32a9ec85ba00c301388b5e943e0913a959d6",
+          "bytes": 6598
         },
         {
           "path": "docs/operability.md",
@@ -742,6 +742,11 @@
           "path": "docs/product/context-access.md",
           "sha256": "1638e2f94262bf35532ff1c6207ce800537025032bc5232137e6eb8f6eb7c5ec",
           "bytes": 4315
+        },
+        {
+          "path": "docs/product/desktop-shell-and-pairing.md",
+          "sha256": "e12c274a10f4889fdc063474c12ef839e7b67921ed8ce961758a8ee20b7c6eb5",
+          "bytes": 5410
         },
         {
           "path": "docs/product/first-run-setup.md",
@@ -765,8 +770,8 @@
         },
         {
           "path": "docs/roadmap/system-work.md",
-          "sha256": "37c1f357e1938dc90f487e0875884addfd89060b6299d633652a5f27eb1368a3",
-          "bytes": 5946
+          "sha256": "7696e224d2dc5feaf8c04d885b8e8e7c6bb7dd3d70bcac372b56abab81e52087",
+          "bytes": 6086
         },
         {
           "path": "docs/system-map.md",
