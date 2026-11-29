@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T19:42:16.289Z",
+  "generatedAt": "2026-11-29T23:42:19.050Z",
   "sources": {
     "seed": {
       "name": "seed",
-      "head": "147837b9c2c264b1d95730f39553474c47918b84",
-      "syncedAt": "2026-11-29T09:10:45.264Z",
+      "head": "cd65202b238c8d1c4c3c26aa360e391c0c979775",
+      "syncedAt": "2026-11-29T23:42:18.932Z",
       "files": [
         {
           "path": "README.md",
@@ -14,8 +14,8 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "afa9a25445c830f4c6e0aace122a6d7cb606300224a888d1672fa48521d687f0",
-          "bytes": 2034
+          "sha256": "4ef58afabe94b86d1932f450dca5f6cd99e43044d2d1e3a57bd154e989e284f3",
+          "bytes": 2180
         },
         {
           "path": "docs/adr/0001-contingency-evidence-for-the-first-agent-definition-slice.md",
@@ -23,9 +23,14 @@
           "bytes": 5042
         },
         {
+          "path": "docs/adr/0002-explicit-starter-autonomy.md",
+          "sha256": "46a459a068437fa5615283c0e343ca799904de0fb34ef9bdd9f5d4b6698a48cd",
+          "bytes": 1505
+        },
+        {
           "path": "docs/adr/README.md",
-          "sha256": "1b09bbe8b0a9ef0671d00d51b85a0b5168d58a06c92d43ec111afe4c0ba0d6f7",
-          "bytes": 716
+          "sha256": "647586ff0ac48c7cefdad32b81dbf482b4e69e15c45ea598d844a3ea0234e2ac",
+          "bytes": 814
         },
         {
           "path": "docs/architecture.md",
@@ -74,8 +79,8 @@
         },
         {
           "path": "docs/capabilities/CAP-21-autonomy-policy.md",
-          "sha256": "827e3f73670f224e2ef0d385f3e358b3943c2976a5b6948e5435587e069615e1",
-          "bytes": 6365
+          "sha256": "4ed2f101b4a76aefc9d4842b810863f714adbc7f3da06f7de8b56d8bbc1b553f",
+          "bytes": 7245
         },
         {
           "path": "docs/capabilities/README.md",
@@ -84,8 +89,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "8a4b318ac61f558142ad2448be61ea229304f9e9bfd6de45da4de972e4cd446f",
-          "bytes": 12680
+          "sha256": "c58518671d7bb3165ece57843766f3a1db54f41beffe84b91bb9638ca7e4c60d",
+          "bytes": 12790
         },
         {
           "path": "docs/charter.md",
@@ -99,8 +104,8 @@
         },
         {
           "path": "docs/contracts/autonomy-policy.md",
-          "sha256": "2038201faa970466ea649847b81dcc49d725806d07c2b8ca01ca3948164d43b3",
-          "bytes": 6061
+          "sha256": "bfd9bb2b5ebb51fe8b56c5c4153b8e16abaf11e0075e7ee92bff2c60edf1045b",
+          "bytes": 7306
         },
         {
           "path": "docs/contracts/provider.md",
@@ -680,8 +685,8 @@
     },
     "vivarium": {
       "name": "vivarium",
-      "head": "304f6ccec5f77de92dcf1319ce880a3ad225ae49",
-      "syncedAt": "2026-11-29T19:42:16.284Z",
+      "head": "e1d70ce7ee0ba1a4606ef2e2dbd4b6028d9b70ef",
+      "syncedAt": "2026-11-29T23:42:19.044Z",
       "files": [
         {
           "path": "AGENTS.md",
