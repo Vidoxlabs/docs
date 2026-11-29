@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T06:42:18.630Z",
+  "generatedAt": "2026-11-29T07:12:19.439Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -541,8 +541,8 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "1278573fd9df38d411bfddd5f5080710ee146cf2",
-      "syncedAt": "2026-11-29T06:42:18.624Z",
+      "head": "45ccf2fe7b4b4523ffa41641f46611ff0dc5d94a",
+      "syncedAt": "2026-11-29T07:12:19.434Z",
       "files": [
         {
           "path": "README.md",
@@ -551,8 +551,8 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "2135f0802a757c5a5e31d433095c2c0c7b9418d59687eabb9dda9e32f9fe1496",
-          "bytes": 6682
+          "sha256": "3753b610b7b320b988e42c82d1ae10d53636a77dfc7fe720736abfcdc5ee7371",
+          "bytes": 6787
         },
         {
           "path": "docs/adr/0002-family-peer-imports.md",
@@ -566,8 +566,8 @@
         },
         {
           "path": "docs/architecture.md",
-          "sha256": "e0de068c7b5c792ea3ceac89c81c74d1c8b2402f8b027b94bd54ef3e7223e9c5",
-          "bytes": 23451
+          "sha256": "323b8374a2522f7a182eb1ee202ca51f2be43100a680ddefa3e80c7fccc34958",
+          "bytes": 23627
         },
         {
           "path": "docs/backend/README.md",
@@ -616,8 +616,8 @@
         },
         {
           "path": "docs/capabilities/CAP-22-first-run-setup.md",
-          "sha256": "c33a698dd2123a3320ab695c03725b20666ae6779911c9134ecb81fe8c6f465f",
-          "bytes": 14974
+          "sha256": "d65e33922e956858e5f243bfd6f08c7ec7b4777b4ad0cba4279eb6beaf89c144",
+          "bytes": 15481
         },
         {
           "path": "docs/capabilities/README.md",
@@ -626,8 +626,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "39a77f93547cff1f08fb53488d84f9e2e6b81737ac54aa65da7847e5cb4e3a6d",
-          "bytes": 17041
+          "sha256": "6a87064cff822ec56ae2702d8d7438fb954a4297fd18abde09a384d42880fda3",
+          "bytes": 17111
         },
         {
           "path": "docs/live-test.md",
