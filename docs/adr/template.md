@@ -6,7 +6,7 @@ Capability: `CAP-NN` (or `none`)
 
 ## Context
 
-State the technical problem, constraints, and family rules motivating a decision.
+State the technical problem, constraints, and shared rules motivating a decision.
 
 ## Decision
 

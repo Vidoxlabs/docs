@@ -1,6 +1,6 @@
 # Proposals
 
-This folder holds intake proposals for new family capabilities, cross-repository workflow changes, or scope revisions before they enter `docs/timeline/capabilities.json` or a repository capability spec.
+This folder holds intake proposals for new system capabilities, cross-repository workflow changes, or scope revisions before they enter `docs/timeline/capabilities.json` or a repository capability spec.
 
 ## Rules
 
