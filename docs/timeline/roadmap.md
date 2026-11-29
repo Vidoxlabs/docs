@@ -1,8 +1,8 @@
-# Family development roadmap
+# Development roadmap
 
 Dates are not promised; milestones land when their tests land.
 
-This roadmap organizes family capabilities (`CAP-01` through `CAP-22`, as the catalog grows) across horizons (`Now`, `Next`, `Later`) and maps Bloom's terminal and workspace delivery phases (`P1` through `P6`) onto shared milestones (`M0` through `M9`). No item here implies shipped code until its claim label (`implemented` or `observed`) and test receipts are on record in the owning repository.
+This roadmap organizes system capabilities (`CAP-01` through `CAP-22`, as the catalog grows) across horizons (`Now`, `Next`, `Later`) and maps Bloom's terminal and workspace delivery phases (`P1` through `P6`) onto shared milestones (`M0` through `M9`). No item here implies shipped code until its claim label (`implemented` or `observed`) and test receipts are on record in the owning repository.
 
 ## Horizons and milestones
 

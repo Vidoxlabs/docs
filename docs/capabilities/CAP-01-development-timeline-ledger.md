@@ -13,7 +13,7 @@
 
 ## Why
 
-The family spans eight public repositories (`docs`, `seed`, `capillary`, `myosotis`, `aestivation`, `drosera`, `trellis`, `bloom`), each with its own contracts, tests, and release cadence. Without a shared capability catalog and per-repository ledger convention, milestones, cross-repository dependencies, owner rulings, and implementation claims drift apart across checkouts.
+The systems span eight public repositories (`docs`, `seed`, `capillary`, `myosotis`, `aestivation`, `drosera`, `trellis`, `bloom`), each with its own contracts, tests, and release cadence. Without a shared capability catalog and per-repository ledger convention, milestones, cross-repository dependencies, owner rulings, and implementation claims drift apart across checkouts.
 
 ## What it does
 
@@ -27,14 +27,14 @@ The family spans eight public repositories (`docs`, `seed`, `capillary`, `myosot
   - `docs/timeline/spec-template.md`: standardized 12-section capability specification layout.
 - Establishes hub governance and terminology conventions:
   - `docs/proposals/`: proposal intake rules and template (`P-YYYYMMDD-<slug>.md`).
-  - `docs/adr/`: cross-family ADR numbering (`NNNN-<slug>.md`) and owner ratification rule.
+  - `docs/adr/`: cross-system ADR numbering (`NNNN-<slug>.md`) and owner ratification rule.
   - `docs/conventions/changelog.md`: standardized `docs/CHANGELOG.md` layout across all eight repositories (earlier-history pointer above `## Unreleased`, non-empty subsections only, `(CAP-NN, <repo>#<n>)` entry format).
-  - `docs/glossary.md`: generalized family terminology linked to `seed`'s `docs/lexicon.md` plus definitions for 20 timeline and harness terms and closed role IDs (`chair`, `framing`, `risk`, `coherence`, `sequencing`).
-- Establishes `docs/capabilities/` in every family repository (`README.md`, `index.json`, and lead capability specifications `CAP-NN-<slug>.md`), plus `docs/adr/README.md`, `docs/CHANGELOG.md`, and `AGENTS.md` read-order and same-PR ledger rule updates.
+  - `docs/glossary.md`: generalized terminology linked to `seed`'s `docs/lexicon.md` plus definitions for 20 timeline and harness terms and closed role IDs (`chair`, `framing`, `risk`, `coherence`, `sequencing`).
+- Establishes `docs/capabilities/` in every public system repository (`README.md`, `index.json`, and lead capability specifications `CAP-NN-<slug>.md`), plus `docs/adr/README.md`, `docs/CHANGELOG.md`, and `AGENTS.md` read-order and same-PR ledger rule updates.
 
 ## Contract touchpoints
 
-- `docs/sync.md`: `sources.json` already syncs `docs/` (`.md` and `.json`) from every sibling repository into `sources/<repo>/docs/`, carrying per-repo `docs/capabilities/` and `docs/CHANGELOG.md` updates to the hub automatically after merge.
+- `docs/sync.md`: `sources.json` already syncs `docs/` (`.md` and `.json`) from every source repository into `sources/<repo>/docs/`, carrying per-repo `docs/capabilities/` and `docs/CHANGELOG.md` updates to the hub automatically after merge.
 - `docs/engineering-law.md`: preserves zero runtime dependencies, strict claim honesty (`implemented`, `specified`, `planned`, `observed`), public safety, and zero em-dashes.
 
 ## Tool IDs and events
@@ -75,10 +75,10 @@ The family spans eight public repositories (`docs`, `seed`, `capillary`, `myosot
 - Modifying any source code, runtime test suite, `package.json`, `sources/`, `manifest.json`, or existing `docs/contracts/` documents during Phase 0.
 - Ratifying proposals, ADRs, or pending owner decisions (`D1` to `D14`).
 
-## Family rules and conflicts
+## Shared rules and conflicts
 
-- Honors `docs` hub neutrality: the hub edits only its own pages and never patches sibling repositories from `docs` automation (`sources/` remains a verbatim read-only mirror).
-- Preserves existing contract invariants across siblings (for example `seed`'s Stage 2 roadmap table row assertion and `bloom`'s separate open PR #1 branch ancestry).
+- Honors `docs` hub neutrality: the hub edits only its own pages and never patches source repositories from `docs` automation (`sources/` remains a verbatim read-only mirror).
+- Preserves existing contract invariants across repositories (for example `seed`'s Stage 2 roadmap table row assertion and `bloom`'s separate open PR #1 branch ancestry).
 - Avoids all internal story names and persona names in public hub pages and glossary definitions.
 
 ## Open owner decisions
@@ -96,5 +96,5 @@ None yet (`CAP-01.1` scaffold PR in progress across the eight repositories; `npm
 
 ## Changes
 
-- `2026-11-23`: Initial `CAP-01` specification drafted and Phase 0 scaffold prepared across `docs` and the seven sibling repositories (`CAP-01.1`).
+- `2026-11-23`: Initial `CAP-01` specification drafted and Phase 0 scaffold prepared across `docs` and the seven source repositories (`CAP-01.1`).
 - `2026-11-23`: Review updates: align canonical `D1` to `D14` decision references, record full `CAP-01.1` to `CAP-01.8` slice entries with milestones and `prs: ["docs#1"]`, and document updated changelog, `spec`/`slices`, and `dependsOn` conventions (`CAP-01.1`).

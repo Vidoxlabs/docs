@@ -1,6 +1,6 @@
 # Changelog convention
 
-Every repository in the Vidoxlabs family maintains `docs/CHANGELOG.md` alongside its contract `## Changes` sections and `docs/capabilities/index.json`.
+Every repository across the Vidoxlabs systems maintains `docs/CHANGELOG.md` alongside its contract `## Changes` sections and `docs/capabilities/index.json`.
 
 ## Exact file shape
 
