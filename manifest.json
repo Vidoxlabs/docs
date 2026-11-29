@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T08:42:14.130Z",
+  "generatedAt": "2026-11-29T09:10:46.665Z",
   "sources": {
     "seed": {
       "name": "seed",
-      "head": "ae853c3888fc7bb781843121b6685c94f41c336e",
-      "syncedAt": "2026-11-29T08:12:20.760Z",
+      "head": "147837b9c2c264b1d95730f39553474c47918b84",
+      "syncedAt": "2026-11-29T09:10:45.264Z",
       "files": [
         {
           "path": "README.md",
@@ -39,47 +39,47 @@
         },
         {
           "path": "docs/capabilities/CAP-03-typed-tool-input-output.md",
-          "sha256": "39de21251b5bd1296224f276b0ccf875bcc34bd422e81e9f3ca123fa83afff79",
+          "sha256": "f2d73da7647238e9c4e250c3da6445c96e90512e8a5f4cc4d02aa74b7012cc2e",
           "bytes": 8126
         },
         {
           "path": "docs/capabilities/CAP-06-tool-call-approval-decisions.md",
-          "sha256": "b607e52c0f0a34015be7c437fed21821d48dc1eb1e77b4876efeb21081aee948",
+          "sha256": "c362663d0a5df43ec16c7956abfd284f8406c5073099d1caad68f27a19af7220",
           "bytes": 9782
         },
         {
           "path": "docs/capabilities/CAP-12-step-graph-checkpoints-interrupts.md",
-          "sha256": "95214c9043a583370bfd170ae3b3961db7d92057ba85e63996e08c90b3e26efe",
+          "sha256": "7f6f47f8b47361470fc75b63450add6640d889d1f4449983a5b6cae7dfbeb315",
           "bytes": 9051
         },
         {
           "path": "docs/capabilities/CAP-13-durable-run-store-conformance.md",
-          "sha256": "d9cc6398dd137b1887d8718fcf1616858e4faa569eebbf071b20d7681d020032",
+          "sha256": "3dffc7167daf7e6050310aeb261b735ef3cc6bc2403ab1472e2617bb403dac98",
           "bytes": 6758
         },
         {
           "path": "docs/capabilities/CAP-16-provider-conformance-model-profiles.md",
-          "sha256": "6be6055ccd28db63651fc8eb5dd3a5ffba84a849629315476e580714f1bdd2d1",
+          "sha256": "2750225518c2ecb20aabaed40eeed1d1eb26ed58154eaeef2b387c08a387c389",
           "bytes": 9002
         },
         {
           "path": "docs/capabilities/CAP-17-sandbox-scopes.md",
-          "sha256": "06f8bfdf8f748364f2216860d0b07252811b88578513e4dd550c7e2341376173",
+          "sha256": "be65b0718d7dd1bcb4fd5442607476d102f8d25d47932eac9d6f98ed0b27b1ba",
           "bytes": 6002
         },
         {
           "path": "docs/capabilities/CAP-20-agent-definition.md",
-          "sha256": "7bd169b433703941bbdf07b5bcba3de3a5906f4b868a3edfb7ad683cb19a6057",
+          "sha256": "bb5c280c7cacc370f0067fb4eb2342b5cfa9468695fded03271838127f60fe83",
           "bytes": 11067
         },
         {
           "path": "docs/capabilities/CAP-21-autonomy-policy.md",
-          "sha256": "0547bcb29df6297932aa9c31c1d2e2cd8ff382f9f9161b87e074d6e6efe1e016",
+          "sha256": "827e3f73670f224e2ef0d385f3e358b3943c2976a5b6948e5435587e069615e1",
           "bytes": 6365
         },
         {
           "path": "docs/capabilities/README.md",
-          "sha256": "d4e20feff9c91ab0faa427fc179dca26b4de77450cb3cc0a1547ea8187017255",
+          "sha256": "5fd8307b281f3a54521df6aa4de653d41b13384423f7145cfc0e56b0b940b070",
           "bytes": 545
         },
         {
@@ -129,20 +129,20 @@
         },
         {
           "path": "docs/lexicon.md",
-          "sha256": "c9c8ca32eeda28b25dbe5bbcc3a1532199fd4936dcd1d8a22b34cf31d5bbd0d4",
-          "bytes": 4728
+          "sha256": "cd41968eb7089811625351796408e90ab61cf090dc8861dd0015080cb5eba5c7",
+          "bytes": 4725
         },
         {
           "path": "docs/roadmap.md",
-          "sha256": "c632ecb2852e2c8292fd0313959a15511a10ab72afd14917952db1a761ffbbec",
+          "sha256": "60975c1b1828fa01568ce8c6aee1c5de8e70bc1fce908a2265912c77fb0e95d5",
           "bytes": 4224
         }
       ]
     },
     "capillary": {
       "name": "capillary",
-      "head": "a4b119e6851315d97fe2f7763fabd380d7208ad0",
-      "syncedAt": "2026-11-28T00:36:05.933Z",
+      "head": "8436366efaabf525c442b84ecec7c0c24b7c4ee4",
+      "syncedAt": "2026-11-29T09:10:45.473Z",
       "files": [
         {
           "path": "README.md",
@@ -166,18 +166,18 @@
         },
         {
           "path": "docs/capabilities/CAP-05-codebase-context-packer.md",
-          "sha256": "fa4e0750bc265132f0ea8ca167c271353e7dadb7489986594398da126f17b366",
+          "sha256": "6a7c0a34064268e9d9fee625c600016a0d3475cb09df410dd00f55a02c5d77d6",
           "bytes": 16557
         },
         {
           "path": "docs/capabilities/CAP-18-symbol-outline-packed-context.md",
-          "sha256": "a79dcbee61148baf051593122eeb4b95db04b11109c5f4ad5e5c52153c34a7e7",
+          "sha256": "b6abeda54eca2b2fb108b9adfeca84821393809e4c7d9ffdc815fd9b42c296b8",
           "bytes": 6034
         },
         {
           "path": "docs/capabilities/README.md",
-          "sha256": "2243c1d27b24f659aa6e2917a12c403270b5c4644f8dbcba78fd13c052327681",
-          "bytes": 546
+          "sha256": "5b77d41d9c51315cc055e8023376da671acdde016b965afa1cb93243af739ca1",
+          "bytes": 539
         },
         {
           "path": "docs/capabilities/index.json",
@@ -186,8 +186,8 @@
         },
         {
           "path": "docs/charter.md",
-          "sha256": "5ac9a732ab6d2be21dddc4929794e67e95e93842edab0804f63a69a577ceafe8",
-          "bytes": 2414
+          "sha256": "c4d2ee7d025316bd560e30834a5bb7ee279e97f16bf3a1725e172f616b9e2fcc",
+          "bytes": 2413
         },
         {
           "path": "docs/contracts/relations.md",
@@ -196,12 +196,12 @@
         },
         {
           "path": "docs/contracts/retrieval.md",
-          "sha256": "5e87f5065d51822d5afb11f770bcce281c5ffe40edca2a138afbd4f90b24160a",
+          "sha256": "d681bb97eafc33b1247e66c23d0d4a1bef15fc5f907c4991378aec686c1c41b3",
           "bytes": 12889
         },
         {
           "path": "docs/interop.md",
-          "sha256": "e807babdca58502eb393ec24c53dcaea88e2aff37e12225c3ab5e6417c0b0c7c",
+          "sha256": "8e7a1211cd6b03018e617f3c4145fc4f65c3a340baa8f11d3286d1f7b744e6fa",
           "bytes": 2761
         },
         {
@@ -213,13 +213,13 @@
     },
     "myosotis": {
       "name": "myosotis",
-      "head": "4c7a8b8ef632c8b36a2f92d9be6d1cefdcf10db9",
-      "syncedAt": "2026-11-24T14:12:23.374Z",
+      "head": "206c7a82dd18a5ef23029f9866cf450d26b7d917",
+      "syncedAt": "2026-11-29T09:10:45.662Z",
       "files": [
         {
           "path": "README.md",
-          "sha256": "cfe0383823803b79c0511834f4a01143b1399a18db7856632008b18ddc4a98a1",
-          "bytes": 4897
+          "sha256": "771b95e98863b7e8477c71ccd842f4175cc6276db6d21d6d1633b2cae3c158b5",
+          "bytes": 4901
         },
         {
           "path": "docs/CHANGELOG.md",
@@ -238,8 +238,8 @@
         },
         {
           "path": "docs/capabilities/CAP-11-memory-integration.md",
-          "sha256": "4eb7df94ea818b803d843616fa346391e9b829ffab0a81c51bb628e6582c354a",
-          "bytes": 7996
+          "sha256": "29709265d84e0fe867554aa138f5e570d6a7f0312e542fd8d33111f9201fee68",
+          "bytes": 8001
         },
         {
           "path": "docs/capabilities/README.md",
@@ -278,20 +278,20 @@
         },
         {
           "path": "docs/interop.md",
-          "sha256": "9334b53fb36dafa11e4e57b847e85f92519fd049f172f38825a45d3b7bad6b45",
-          "bytes": 3565
+          "sha256": "55a93d86cd5e62328196896c5099d4e45a2cbed8e4bda0e46a635e7483ef9caf",
+          "bytes": 3584
         }
       ]
     },
     "aestivation": {
       "name": "aestivation",
-      "head": "f506c9e9a25017ea354e68861ce9112e90d73374",
-      "syncedAt": "2026-11-24T14:12:23.584Z",
+      "head": "de803badda9e9ea12712c2d8fbcdec2a9ddac1ad",
+      "syncedAt": "2026-11-29T09:10:45.865Z",
       "files": [
         {
           "path": "README.md",
-          "sha256": "aaf5a24202f667129d71c824be178004c1091ca059ae1ae77ab0f91eb2368a7c",
-          "bytes": 4724
+          "sha256": "bc83dd4ba4eabb24e62eb8dfaa435a30d629a60285297a605103e7387645e25b",
+          "bytes": 4728
         },
         {
           "path": "docs/CHANGELOG.md",
@@ -310,8 +310,8 @@
         },
         {
           "path": "docs/capabilities/CAP-07-plan-review-approval-loop.md",
-          "sha256": "0a07a2fd087728e9255ac91072782c9d1a91857c2be4bbb6718bfc83f7b93d78",
-          "bytes": 8675
+          "sha256": "7807be6ee038aff1d599c685d0e60e83134c0cadbd9ea561d07297e33bbbf49f",
+          "bytes": 8680
         },
         {
           "path": "docs/capabilities/README.md",
@@ -345,20 +345,20 @@
         },
         {
           "path": "docs/interop.md",
-          "sha256": "1578983ced21dd6ef6ce35068e5619a115715b9088fe91db2bb56339432e86b6",
-          "bytes": 3845
+          "sha256": "d451e94c20161fc4ebae52d7199cb56f2fde499fdd75f302f3cc2659445f6085",
+          "bytes": 3864
         }
       ]
     },
     "drosera": {
       "name": "drosera",
-      "head": "34c5c29c15f1d1f8baa6de6d5016f4809d68f098",
-      "syncedAt": "2026-11-24T14:12:23.760Z",
+      "head": "1b49e5f05f2ddcae69820a606e86ab8aad810df0",
+      "syncedAt": "2026-11-29T09:10:46.063Z",
       "files": [
         {
           "path": "README.md",
-          "sha256": "7bb4acb1f0d979275113c15ea58b4c079de73f3c47c1fa9e540d4c860f5d04c5",
-          "bytes": 3979
+          "sha256": "c883cfe465e78d80ce8653c8717cdaa08f2c272b89a92cdd838b910add160a94",
+          "bytes": 3983
         },
         {
           "path": "docs/CHANGELOG.md",
@@ -377,17 +377,17 @@
         },
         {
           "path": "docs/capabilities/CAP-09-run-guards-hook-chain.md",
-          "sha256": "5dec4e41515cf0e5510b192b05f43bb75e43c86b7a39d7c55a6759f254924fdb",
+          "sha256": "7b12e3ef771b6f021ef1f805632bc786c9c8333f2e99a5cc6d62482c93f2c3ba",
           "bytes": 9659
         },
         {
           "path": "docs/capabilities/CAP-19-skill-safety-scan.md",
-          "sha256": "7f624356dbdc82643a0d7b4e6b4421b436feae8b7173e31ad042484015457568",
-          "bytes": 8540
+          "sha256": "f2cd4f3f40aa04f3dc751e12889a3fadcd97fd4d3361216192a5c52a0523d0f0",
+          "bytes": 8554
         },
         {
           "path": "docs/capabilities/README.md",
-          "sha256": "73e77b72d9617de6dbe2500b6e128a6634a139cf5587df355df0cf663dce5409",
+          "sha256": "a95eb080035e530b2f259e21e650dd165da07971506a9e1a4afccc92f74d1567",
           "bytes": 434
         },
         {
@@ -397,8 +397,8 @@
         },
         {
           "path": "docs/charter.md",
-          "sha256": "5dd83fbc7ac55d1105b467a1e27da08c617b3144d1a768108870cf07ba060abe",
-          "bytes": 2933
+          "sha256": "b98aa2385237e667b1139c4ad8cfe2193d9222aa1991beb47c7692b4bb30298b",
+          "bytes": 2913
         },
         {
           "path": "docs/contracts/cookbook.md",
@@ -417,30 +417,30 @@
         },
         {
           "path": "docs/contracts/tools.md",
-          "sha256": "7f526232011ef3880cd2a85185201bd941a6b61222de4c5aa1dd8f58d646249f",
-          "bytes": 5303
+          "sha256": "93044f097d1e9ab0de4e2aabb0d2a6a8405c9d0adb79f7472cf2c86f2d1cae27",
+          "bytes": 5304
         },
         {
           "path": "docs/interop.md",
-          "sha256": "b0dbabf8782764b28d1b9ce9d09eb022f4e182d025bde988ed676b82fcf1c4bb",
-          "bytes": 4279
+          "sha256": "fb2e69c7c3ff685f9c96997450521daea0506f76420a32890b770c837c5771b3",
+          "bytes": 4299
         }
       ]
     },
     "trellis": {
       "name": "trellis",
-      "head": "76d59fb1edb6b7093ae8a42ca29e4bfbd524f5e1",
-      "syncedAt": "2026-11-24T14:12:23.932Z",
+      "head": "c0fc6e538b37e390bddc9c412c110a99d5c1cd92",
+      "syncedAt": "2026-11-29T09:10:46.220Z",
       "files": [
         {
           "path": "README.md",
-          "sha256": "82ed3204e427207c70a204c2d9d3b8af2e2318de0d581e8445c22caea43c011e",
-          "bytes": 4710
+          "sha256": "3848a596cdcbae917d97fc844e0eefff89240149ffe07e615a95e310dd393238",
+          "bytes": 4715
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "c332d241ab4f2d05a802cba1069e91185a573ac5f687c82909cd0b8f6402b933",
-          "bytes": 388
+          "sha256": "deab1d8b72b9a5afdf44d70420c93944ea2736e2717823631ae10df916c84174",
+          "bytes": 394
         },
         {
           "path": "docs/adr/README.md",
@@ -449,8 +449,8 @@
         },
         {
           "path": "docs/architecture.md",
-          "sha256": "5c9e0341504f1c5cc2ce0a38176e8c8a22c72d9ac43baa9ac0f0ae5a5d6b6e4d",
-          "bytes": 3971
+          "sha256": "8e2ad97a942f7a8829f5cbc431a3258d76c974e324332fde1192bcdbc775317b",
+          "bytes": 3975
         },
         {
           "path": "docs/capabilities/README.md",
@@ -464,18 +464,18 @@
         },
         {
           "path": "docs/charter.md",
-          "sha256": "17fa387ab0fd9cd4ce3cd488ac8e00cc5c21189139137d56f3a1a77874aba199",
-          "bytes": 3559
+          "sha256": "cee3f360095e4831cf774fb509a885898ef82f008c9a5b8794a0224b6940cb09",
+          "bytes": 3580
         },
         {
           "path": "docs/contracts/grid.md",
-          "sha256": "1ea833717c4bbea74cf1ba50fd9256f87bc52dfaa8817055a6c38e1121a8314d",
-          "bytes": 3032
+          "sha256": "f267f2f3cfabc69a5a737634eaef788ee8928b9cfce137ad2d034cbb47a78fcb",
+          "bytes": 3052
         },
         {
           "path": "docs/contracts/probes.md",
-          "sha256": "91b0822e1f9bccf845c879274f513749caf747a9710b994b79336d5a44d7a63e",
-          "bytes": 9790
+          "sha256": "83c0e379df0c3463cc395200db0c85b7185932db27861f8cd347987e9413e0e0",
+          "bytes": 9794
         },
         {
           "path": "docs/evidence/family-grid-2026-11-22-after-predecessor-coverage.md",
@@ -534,15 +534,15 @@
         },
         {
           "path": "docs/interop.md",
-          "sha256": "03024539ddbbdef2b10a119b0cd8e86b04a7d866ae5daca416b302cac1e712c8",
-          "bytes": 6878
+          "sha256": "9eb164f10af1f2662a85385dc344798fcb9177ef1dc994e2166b9b77408fea7b",
+          "bytes": 6865
         }
       ]
     },
     "bloom": {
       "name": "bloom",
-      "head": "03a629ea1a5c89679f86b633b16dbe6f042e5d7e",
-      "syncedAt": "2026-11-29T08:42:14.126Z",
+      "head": "8becfd119addb158f78513c332cbb16289e9195b",
+      "syncedAt": "2026-11-29T09:10:46.469Z",
       "files": [
         {
           "path": "README.md",
@@ -551,12 +551,12 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "ae6b9289c6f8690ca3f6f5bc83b4530e5b0cbe8fbed70255352df3c62ef481bd",
-          "bytes": 8146
+          "sha256": "e21daec9ba5be6efd274d5a4febfd5bd0925351b8b490d3a74967a5682ab0d71",
+          "bytes": 8387
         },
         {
           "path": "docs/adr/0002-family-peer-imports.md",
-          "sha256": "4669f617eac22ecdb8d307a5ce33171ef34c3d36b43167f7c265aa605a3ff2ae",
+          "sha256": "84d512c0549edd7e7d19a607530edbe5fb5aae7bda7970b51e64ca0404adddf9",
           "bytes": 790
         },
         {
@@ -591,32 +591,32 @@
         },
         {
           "path": "docs/capabilities/CAP-04-workspace-tools-coding-loop.md",
-          "sha256": "a2c69d9e60d039b8fb1cf1f56bd79241d125208d77234fd74d2c427cb6f439be",
+          "sha256": "6e0754c2f689a8876e6ad620e40c3d732890955e077c9283699dd76a819ab231",
           "bytes": 16866
         },
         {
           "path": "docs/capabilities/CAP-08-seat-orchestration.md",
-          "sha256": "b3baa8b7a606e2eaba8c47ee6efcc04a3fddccc9397453e259903df93b10b28b",
+          "sha256": "82316a3daffcf5d909ea25dabfa3ae7bd87ce295cbaf973aedb02a68d61102df",
           "bytes": 6916
         },
         {
           "path": "docs/capabilities/CAP-10-trace-observability.md",
-          "sha256": "a530aef52d930a80db3d20a24b4c6c8d3b76c90a3f660706c27d171dde77912b",
+          "sha256": "1832e1b12e50763da845526e89fe7c656371a608924c388c51311106a45e6e2d",
           "bytes": 6001
         },
         {
           "path": "docs/capabilities/CAP-14-eval-harness.md",
-          "sha256": "1d9bf5dba9ff36e9954d5f7af8cd7220b5182b9a32a6a51752f6dfc401373018",
+          "sha256": "14ffb8a98fc603f85abacd55383ec28e077c0e315d346e945f297e74c7b834bf",
           "bytes": 6459
         },
         {
           "path": "docs/capabilities/CAP-15-research-flow.md",
-          "sha256": "cc6469111366f93f054bc5ab2323384bfe6d7cf6fb04ed14219682c8934233be",
+          "sha256": "ae2f8d1c71fba0efb2c32c47c47186ad2f90758d52c67568a4fcca5d1db7f5d8",
           "bytes": 6117
         },
         {
           "path": "docs/capabilities/CAP-22-first-run-setup.md",
-          "sha256": "847d6b9e8b5f95ae2c5738cab0124016c8a85f717c8c489e169926fcdf9fbe32",
+          "sha256": "556ada4325fa25c01fc61f1ebedabfb39791d53dd640285ae35af291b6b65a82",
           "bytes": 17243
         },
         {
@@ -680,8 +680,8 @@
     },
     "vivarium": {
       "name": "vivarium",
-      "head": "a3554aaf12454c465ba13a4169ec0e0e8bbf2e01",
-      "syncedAt": "2026-11-29T08:12:21.113Z",
+      "head": "14e3079f1ad0809e43fe2bdb34f873fa39bd1d07",
+      "syncedAt": "2026-11-29T09:10:46.650Z",
       "files": [
         {
           "path": "AGENTS.md",
@@ -690,7 +690,7 @@
         },
         {
           "path": "README.md",
-          "sha256": "61e93a87f7a91c337ec0ff371e3943b9a8d057af14cd092cd7830eb94bdfe2c8",
+          "sha256": "c82fdc92f651fd036e29963cc7a15d0ce55d344347bcb214bbb56d41929be24b",
           "bytes": 10567
         },
         {
@@ -730,8 +730,8 @@
         },
         {
           "path": "docs/docs-timeline.md",
-          "sha256": "27ca5a3436d294f3a172f0e4775806652bfbc35c19fdea14ac4fefacb998d3fd",
-          "bytes": 5493
+          "sha256": "9a2565fc87a8c4becda62338bb16f232b80ada33551c8ca12c374333172e9666",
+          "bytes": 6100
         },
         {
           "path": "docs/operability.md",
@@ -770,7 +770,7 @@
         },
         {
           "path": "docs/system-map.md",
-          "sha256": "b11f285220d95ed5a00b1fd5a791c3f6983f52d844d9d2733fad209d5cccbc41",
+          "sha256": "6d3740bce70a5bb388b8792c15a30806d861f7e9bbcd921c27f0fa4af761dca5",
           "bytes": 2462
         },
         {
