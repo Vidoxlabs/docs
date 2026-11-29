@@ -141,14 +141,15 @@
         "bloom#4",
         "bloom#5",
         "bloom#8",
-        "bloom#9"
+        "bloom#9",
+        "bloom#32"
       ],
       "commits": [],
       "adr": [
         "docs/adr/0002-family-peer-imports.md"
       ],
       "decision": null,
-      "updated": "2026-11-24"
+      "updated": "2026-11-29"
     },
     {
       "id": "CAP-05",
@@ -591,7 +592,7 @@
       "slices": [
         {
           "id": "CAP-22.1",
-          "title": "The scripted first-run setup in the terminal, with answers and template modes, the three stored records, and typed readiness",
+          "title": "Scripted first-run setup with matching-kind templates, answers files, stored records, and typed readiness",
           "milestone": "M3",
           "status": "landed"
         },

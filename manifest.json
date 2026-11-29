@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T06:12:20.235Z",
+  "generatedAt": "2026-11-29T06:42:18.630Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -541,8 +541,8 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "dc58dc7118f5db500414660271675be81470183a",
-      "syncedAt": "2026-11-29T06:12:20.230Z",
+      "head": "1278573fd9df38d411bfddd5f5080710ee146cf2",
+      "syncedAt": "2026-11-29T06:42:18.624Z",
       "files": [
         {
           "path": "README.md",
@@ -551,8 +551,8 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "493cc61bac1493b04647536fdb32b3224d02d07582bd834228b5441895c0e8af",
-          "bytes": 6348
+          "sha256": "2135f0802a757c5a5e31d433095c2c0c7b9418d59687eabb9dda9e32f9fe1496",
+          "bytes": 6682
         },
         {
           "path": "docs/adr/0002-family-peer-imports.md",
@@ -591,8 +591,8 @@
         },
         {
           "path": "docs/capabilities/CAP-04-workspace-tools-coding-loop.md",
-          "sha256": "63fc842680db6ac21350a39b69f4b93e5bb9cf830d0f55f2cd2ab61b5ae15be7",
-          "bytes": 16666
+          "sha256": "a2c69d9e60d039b8fb1cf1f56bd79241d125208d77234fd74d2c427cb6f439be",
+          "bytes": 16866
         },
         {
           "path": "docs/capabilities/CAP-08-seat-orchestration.md",
@@ -616,8 +616,8 @@
         },
         {
           "path": "docs/capabilities/CAP-22-first-run-setup.md",
-          "sha256": "dec0c10d675a2aac395309127e9824c3498ed427a780a30961705e08678f96d3",
-          "bytes": 14386
+          "sha256": "c33a698dd2123a3320ab695c03725b20666ae6779911c9134ecb81fe8c6f465f",
+          "bytes": 14974
         },
         {
           "path": "docs/capabilities/README.md",
@@ -626,8 +626,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "4618740d4486f714edae90022da86c742e1f9aa5d0bab970d0cb12e9f528701c",
-          "bytes": 17040
+          "sha256": "39a77f93547cff1f08fb53488d84f9e2e6b81737ac54aa65da7847e5cb4e3a6d",
+          "bytes": 17041
         },
         {
           "path": "docs/live-test.md",
