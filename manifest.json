@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T05:42:19.323Z",
+  "generatedAt": "2026-11-30T06:12:20.230Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -146,8 +146,8 @@
     },
     "capillary": {
       "name": "capillary",
-      "head": "477828a27586e26838ef4ea22b27f5ca48766ccb",
-      "syncedAt": "2026-11-30T05:12:19.706Z",
+      "head": "7e8adde59bc66dada5106d23a3eb0b11dc857dab",
+      "syncedAt": "2026-11-30T06:12:20.226Z",
       "files": [
         {
           "path": "README.md",
@@ -156,8 +156,8 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "06762b8a46b8c0f3aa6888ccbd4c069af319f72452e4d3bbf2524bbca272bf7a",
-          "bytes": 677
+          "sha256": "ce7c9c6e60fae9766063ef3fa50ceb3f5265b9af8c7c3f92c9eec35b29e6622d",
+          "bytes": 931
         },
         {
           "path": "docs/adr/README.md",
@@ -186,8 +186,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "64452f395d7e0204d8c73f079a8a1360ea9716a696a355244808065ea648e2d5",
-          "bytes": 5536
+          "sha256": "906b3733ad1bc16f3038e0f7d07eb7590c816e83f3cbf2089de8628e6b8596cf",
+          "bytes": 5592
         },
         {
           "path": "docs/charter.md",
@@ -201,8 +201,8 @@
         },
         {
           "path": "docs/contracts/retrieval.md",
-          "sha256": "d681bb97eafc33b1247e66c23d0d4a1bef15fc5f907c4991378aec686c1c41b3",
-          "bytes": 12889
+          "sha256": "8d69af15f789ff5f63a8c5f2e43068ab89af87712a57a7a7d6004cf1e72d3b14",
+          "bytes": 13354
         },
         {
           "path": "docs/interop.md",
