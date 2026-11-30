@@ -16,9 +16,9 @@ List any existing capabilities (`CAP-NN`) affected or state why a new capability
 
 ## Touched repositories
 
-Name the proposed lead repository and every touched repository within the family stack.
+Name the proposed lead repository and every touched repository within the systems stack.
 
-## Risks and family rules
+## Risks and shared rules
 
 Describe stack boundary impacts, zero-dependency constraints, claim discipline implications, and reversibility.
 

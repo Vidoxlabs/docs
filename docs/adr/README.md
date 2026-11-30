@@ -1,6 +1,6 @@
 # Architecture Decision Records
 
-This folder defines the Architecture Decision Record (ADR) convention for the `docs` hub and every sibling repository in the Vidoxlabs family.
+This folder defines the Architecture Decision Record (ADR) convention for the `docs` hub and every public repository across the Vidoxlabs systems.
 
 ## Naming and numbering
 

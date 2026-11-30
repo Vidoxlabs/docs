@@ -1,6 +1,6 @@
 # Development timeline
 
-This folder is the public development timeline and capability ledger for the Vidoxlabs agent family. It coordinates work across `docs`, `seed`, `capillary`, `myosotis`, `aestivation`, `drosera`, `trellis`, and `bloom` without putting code implementation inside the documentation hub.
+This folder is the public development timeline and capability ledger for the Vidoxlabs agent systems. It coordinates work across `docs`, `seed`, `capillary`, `myosotis`, `aestivation`, `drosera`, `trellis`, and `bloom` without putting code implementation inside the documentation hub.
 
 ## How to use the timeline
 
@@ -34,5 +34,5 @@ Work moves through four stages so design, review, implementation, and documentat
 - [Proposals](../proposals/README.md) and [proposal template](../proposals/template.md)
 - [Architecture Decision Records](../adr/README.md) and [ADR template](../adr/template.md)
 - [Changelog convention](../conventions/changelog.md)
-- [Family glossary](../glossary.md)
+- [Shared glossary](../glossary.md)
 - [Hub capabilities folder](../capabilities/README.md)

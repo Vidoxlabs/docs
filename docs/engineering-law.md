@@ -1,6 +1,6 @@
 # Engineering law
 
-The discipline shared by the public Vidoxlabs repositories, kept here in one page and linked from the family.
+The discipline shared by the public Vidoxlabs repositories, kept here in one page and linked across the systems.
 
 - License: MIT, exact text, one copy per repository, no riders.
 - Dependencies: zero at runtime. A dependency proposal is an architecture decision before it is a package.
