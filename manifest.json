@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T00:42:19.481Z",
+  "generatedAt": "2026-11-30T01:42:19.408Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -546,8 +546,8 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "324b4ab14b421f454d1d97141fc748de72b6cd63",
-      "syncedAt": "2026-11-30T00:42:19.477Z",
+      "head": "41dff405b2a0feef32f31033bf320dc7d8e07e0f",
+      "syncedAt": "2026-11-30T01:42:19.404Z",
       "files": [
         {
           "path": "README.md",
@@ -556,8 +556,8 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "d87ef72d775bbd3616c5b6083a7e358671d106b147b2d28a02a144e3c2adde84",
-          "bytes": 8635
+          "sha256": "2a269406f7e2878bd589ca2486651960c27d700c1d5d60f605cd009386b31c33",
+          "bytes": 8855
         },
         {
           "path": "docs/adr/0002-family-peer-imports.md",
@@ -626,8 +626,8 @@
         },
         {
           "path": "docs/capabilities/CAP-22-first-run-setup.md",
-          "sha256": "a1e04787b8f648acc597a87818c16097fef9cb294e17631e397b03b3dcd092a0",
-          "bytes": 18439
+          "sha256": "a8d182edcba40e82425e6a4babbe6cb7af6ae4a5d445893bb21949617d931e97",
+          "bytes": 19178
         },
         {
           "path": "docs/capabilities/README.md",
@@ -636,8 +636,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "5232635c2e25e635c096b7652f038da009bb274f7b80253e082174ca41e9524d",
-          "bytes": 17651
+          "sha256": "6b4120ea21b80dba8ed708145e8f84582ca8a9712db8da220ff83c709aa91e0f",
+          "bytes": 17893
         },
         {
           "path": "docs/live-test.md",
