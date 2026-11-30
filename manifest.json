@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T05:12:20.231Z",
+  "generatedAt": "2026-11-30T05:42:19.323Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -434,8 +434,8 @@
     },
     "trellis": {
       "name": "trellis",
-      "head": "4a57857e44987bd19a5c8788afa35a4a2ad984c5",
-      "syncedAt": "2026-11-30T05:12:20.086Z",
+      "head": "654bc61b98cfce1107ee2972e6c1ffb50f7e895b",
+      "syncedAt": "2026-11-30T05:42:19.320Z",
       "files": [
         {
           "path": "README.md",
@@ -536,6 +536,11 @@
           "path": "docs/evidence/family-grid-2026-11-23-trellis-0.8.0.md",
           "sha256": "ca2aeab35c4e21fc8df01f2e1252951377997773d40e2bfcb8bcb5edfcb62038",
           "bytes": 1434
+        },
+        {
+          "path": "docs/evidence/family-grid-2026-11-30-trellis-0.8.0.md",
+          "sha256": "8d8715592173f464146fcb808acdef4089a0f5a0f9bf9b4d6d6d2dbaeb0a7438",
+          "bytes": 1446
         },
         {
           "path": "docs/interop.md",
