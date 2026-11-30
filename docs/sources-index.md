@@ -4,14 +4,14 @@ This index is written by the sync run. Each repository below is copied verbatim 
 
 | Repository | Head | Synced | Files |
 | --- | --- | --- | --- |
-| [seed](https://github.com/Vidoxlabs/seed) | `cd65202` | 2026-11-29 | 27 |
-| [capillary](https://github.com/Vidoxlabs/capillary) | `8436366` | 2026-11-29 | 13 |
-| [myosotis](https://github.com/Vidoxlabs/myosotis) | `206c7a8` | 2026-11-29 | 13 |
+| [seed](https://github.com/Vidoxlabs/seed) | `3acc358` | 2026-11-30 | 27 |
+| [capillary](https://github.com/Vidoxlabs/capillary) | `477828a` | 2026-11-30 | 13 |
+| [myosotis](https://github.com/Vidoxlabs/myosotis) | `a4def81` | 2026-11-30 | 13 |
 | [aestivation](https://github.com/Vidoxlabs/aestivation) | `de803ba` | 2026-11-29 | 12 |
-| [drosera](https://github.com/Vidoxlabs/drosera) | `1b49e5f` | 2026-11-29 | 14 |
-| [trellis](https://github.com/Vidoxlabs/trellis) | `c0fc6e5` | 2026-11-29 | 21 |
+| [drosera](https://github.com/Vidoxlabs/drosera) | `aacc589` | 2026-11-30 | 14 |
+| [trellis](https://github.com/Vidoxlabs/trellis) | `4a57857` | 2026-11-30 | 21 |
 | [bloom](https://github.com/Vidoxlabs/bloom) | `26ba597` | 2026-11-30 | 23 |
-| [vivarium](https://github.com/Vidoxlabs/vivarium) | `a151e59` | 2026-11-30 | 21 |
+| [vivarium](https://github.com/Vidoxlabs/vivarium) | `cd41e78` | 2026-11-30 | 21 |
 | [videsign](https://github.com/Vidoxlabs/videsign) | `08f6660` | 2026-11-28 | 3 |
 
-Run: 2026-11-30T03:50:33.926Z
+Run: 2026-11-30T05:12:20.231Z
