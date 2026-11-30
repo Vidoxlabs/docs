@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T03:42:20.917Z",
+  "generatedAt": "2026-11-30T03:50:33.926Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -690,8 +690,8 @@
     },
     "vivarium": {
       "name": "vivarium",
-      "head": "424b9743385b60a76e3ba2b71b16f92abf012779",
-      "syncedAt": "2026-11-30T00:12:19.538Z",
+      "head": "a151e5993ddc72adb83fe4d9d695721078a9446b",
+      "syncedAt": "2026-11-30T03:50:33.922Z",
       "files": [
         {
           "path": "AGENTS.md",
@@ -700,8 +700,8 @@
         },
         {
           "path": "README.md",
-          "sha256": "c82fdc92f651fd036e29963cc7a15d0ce55d344347bcb214bbb56d41929be24b",
-          "bytes": 10567
+          "sha256": "7beed58a86b98ace8a2f21afc9a0fb5f6ae93aaf757ae11111da819e6182627a",
+          "bytes": 9504
         },
         {
           "path": "docs/adr/0001-umbrella-with-submodules.md",
@@ -750,8 +750,8 @@
         },
         {
           "path": "docs/operability.md",
-          "sha256": "5ac3d1abc38783a40826d945e1a154e96cf13f19d2e24a798ea319ecf2b1ddf8",
-          "bytes": 5048
+          "sha256": "9df4fa16a96eaceccf3cfc7abb67923e1237979bc27f47ac5851410094b6c293",
+          "bytes": 5647
         },
         {
           "path": "docs/product/context-access.md",
@@ -790,7 +790,7 @@
         },
         {
           "path": "docs/system-map.md",
-          "sha256": "6d3740bce70a5bb388b8792c15a30806d861f7e9bbcd921c27f0fa4af761dca5",
+          "sha256": "c9754f6db7f30c3fa09e58645056b1ab5ccb0d740ade4129b327cfe497fd4127",
           "bytes": 2462
         },
         {
