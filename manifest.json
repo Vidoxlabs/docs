@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T23:42:19.050Z",
+  "generatedAt": "2026-11-30T00:12:19.547Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -546,8 +546,8 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "8becfd119addb158f78513c332cbb16289e9195b",
-      "syncedAt": "2026-11-29T09:10:46.469Z",
+      "head": "ee2e8529e5e6ef2a8a66220e888d21ae961be790",
+      "syncedAt": "2026-11-30T00:12:19.408Z",
       "files": [
         {
           "path": "README.md",
@@ -556,13 +556,18 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "e21daec9ba5be6efd274d5a4febfd5bd0925351b8b490d3a74967a5682ab0d71",
-          "bytes": 8387
+          "sha256": "aaf264a55c135537901e44f8e02df54c60c182d798aa7fed6e8c169f3bf090df",
+          "bytes": 8508
         },
         {
           "path": "docs/adr/0002-family-peer-imports.md",
           "sha256": "84d512c0549edd7e7d19a607530edbe5fb5aae7bda7970b51e64ca0404adddf9",
           "bytes": 790
+        },
+        {
+          "path": "docs/adr/0003-chat-first-workspace.md",
+          "sha256": "6e2355005308986ccb793d8d7bc11eca34b3848f6cc881dc182922d5214eaee5",
+          "bytes": 2024
         },
         {
           "path": "docs/adr/README.md",
@@ -621,8 +626,8 @@
         },
         {
           "path": "docs/capabilities/CAP-22-first-run-setup.md",
-          "sha256": "556ada4325fa25c01fc61f1ebedabfb39791d53dd640285ae35af291b6b65a82",
-          "bytes": 17243
+          "sha256": "36ac01a60086d921fc8a09b18fd8baf0632d7f42bdb7985592bd6bc470db6fc5",
+          "bytes": 17716
         },
         {
           "path": "docs/capabilities/README.md",
@@ -631,8 +636,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "3266d919c885948b6b2e3cacc07b0d7508ae1ffb977751eab2ac96f8fca968f5",
-          "bytes": 17402
+          "sha256": "44e4ac4715d37b4fe2abd89f7cf629c6793206040eef8835f42b327abe8f933a",
+          "bytes": 17600
         },
         {
           "path": "docs/live-test.md",
@@ -646,8 +651,8 @@
         },
         {
           "path": "docs/ui/interface-contract.md",
-          "sha256": "1f09ee4738f7815698bf55a562be3d51ccf394cc133c20aefd28305d5f51dd44",
-          "bytes": 20606
+          "sha256": "8deed1bbd836992d4f2eec4a084681d840372fc02210a31b66ea0d0b9939045d",
+          "bytes": 21819
         },
         {
           "path": "docs/ui/research/familiar-harness-patterns.md",
@@ -685,8 +690,8 @@
     },
     "vivarium": {
       "name": "vivarium",
-      "head": "e1d70ce7ee0ba1a4606ef2e2dbd4b6028d9b70ef",
-      "syncedAt": "2026-11-29T23:42:19.044Z",
+      "head": "424b9743385b60a76e3ba2b71b16f92abf012779",
+      "syncedAt": "2026-11-30T00:12:19.538Z",
       "files": [
         {
           "path": "AGENTS.md",
@@ -724,9 +729,14 @@
           "bytes": 3642
         },
         {
+          "path": "docs/adr/0006-chat-first-onboarding.md",
+          "sha256": "fe8d490fade5ff259cb4986f90bde8be25a808b58d24e928a78e1d28952db39f",
+          "bytes": 2866
+        },
+        {
           "path": "docs/adr/README.md",
-          "sha256": "66f3fd3461fac1ea5f09d2d9a4b78f135b718db96f73a68a79e63870866663c3",
-          "bytes": 1682
+          "sha256": "1c7e8dd772d70e214325b90fe4b61424de650470d35a8e95534f676c5a547895",
+          "bytes": 1759
         },
         {
           "path": "docs/adr/template.md",
@@ -735,8 +745,8 @@
         },
         {
           "path": "docs/docs-timeline.md",
-          "sha256": "ae5ee4dbcc93e912d9633a87c1fb32a9ec85ba00c301388b5e943e0913a959d6",
-          "bytes": 6598
+          "sha256": "c44e61f81454987751ee6902aa0676a3f9649c96472e5e0d42afae64ccc00176",
+          "bytes": 6988
         },
         {
           "path": "docs/operability.md",
@@ -755,8 +765,8 @@
         },
         {
           "path": "docs/product/first-run-setup.md",
-          "sha256": "b12e766c94518f07a24edf7f4eef6454b07c63672db78fb044c574dcf88c47ae",
-          "bytes": 8440
+          "sha256": "c3d4133b8c6d71a43afe03d2758fece38a46b3071534b4e0bdd944b91d92a1b2",
+          "bytes": 6029
         },
         {
           "path": "docs/product/model-access.md",
@@ -775,8 +785,8 @@
         },
         {
           "path": "docs/roadmap/system-work.md",
-          "sha256": "7696e224d2dc5feaf8c04d885b8e8e7c6bb7dd3d70bcac372b56abab81e52087",
-          "bytes": 6086
+          "sha256": "b8ea90d620b8f386309ca52a0ce11677dd5869245e806925ef63655cddfb858b",
+          "bytes": 6491
         },
         {
           "path": "docs/system-map.md",
