@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T01:42:19.408Z",
+  "generatedAt": "2026-11-30T03:42:20.917Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -546,8 +546,8 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "41dff405b2a0feef32f31033bf320dc7d8e07e0f",
-      "syncedAt": "2026-11-30T01:42:19.404Z",
+      "head": "26ba597aaa3e0fa2f4069000b87a5b8df7d065ec",
+      "syncedAt": "2026-11-30T03:42:20.908Z",
       "files": [
         {
           "path": "README.md",
@@ -626,8 +626,8 @@
         },
         {
           "path": "docs/capabilities/CAP-22-first-run-setup.md",
-          "sha256": "a8d182edcba40e82425e6a4babbe6cb7af6ae4a5d445893bb21949617d931e97",
-          "bytes": 19178
+          "sha256": "8d0eb7ad5def6e217c8fbe3f98b84bc0c9ecd715d23fecc933eda2f22e0dd3ec",
+          "bytes": 19613
         },
         {
           "path": "docs/capabilities/README.md",
@@ -636,8 +636,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "6b4120ea21b80dba8ed708145e8f84582ca8a9712db8da220ff83c709aa91e0f",
-          "bytes": 17893
+          "sha256": "54e211b8c4131c607436d21300d2fb7ebea7e8559df5cfedf60f758201d32bf5",
+          "bytes": 18209
         },
         {
           "path": "docs/live-test.md",
@@ -651,8 +651,8 @@
         },
         {
           "path": "docs/ui/interface-contract.md",
-          "sha256": "8deed1bbd836992d4f2eec4a084681d840372fc02210a31b66ea0d0b9939045d",
-          "bytes": 21819
+          "sha256": "b03ec6e485de26771caff58adec12ddf4136d71b7e2b1c451b9c7f95ab95d67c",
+          "bytes": 23047
         },
         {
           "path": "docs/ui/research/familiar-harness-patterns.md",
