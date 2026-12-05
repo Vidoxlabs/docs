@@ -7,14 +7,14 @@ import { VERSION } from './sync-core.mjs';
 
 export * from './sync-core.mjs';
 
-const ROLE = 'documentation hub for the Vidoxlabs agent family';
+const ROLE = 'documentation hub for the Vidoxlabs agent systems';
 
 export function about() {
   return Object.freeze({
     name: '@vidoxlabs/docs',
     version: VERSION,
     role: ROLE,
-    province: 'family documentation, written here, synced from every public repository',
+    province: 'shared documentation, written here, synced from every public repository',
   });
 }
 

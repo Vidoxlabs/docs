@@ -1,3 +1,5 @@
+<!-- Managed file. Propose changes by pull request; they are carried into the shared templates. hash: 6da8689a274423c7 -->
+
 # Docs workspace
 
 Docs is a public repository. Everything committed here can be read by anyone.
@@ -7,9 +9,9 @@ Docs is a public repository. Everything committed here can be read by anyone.
 1. `docs/index.md`: the hub's pages.
 2. `docs/sync.md`: the contract the sync implements.
 3. `docs/engineering-law.md`: the shared discipline.
-4. `docs/family.md`: the agent family and this hub's place.
+4. `docs/family.md`: the agent systems and this hub's place.
 5. `docs/site-integration.md`: the specified site handoff.
-6. `docs/timeline/README.md`: the family timeline, roadmap, and working loop.
+6. `docs/timeline/README.md`: the shared timeline, roadmap, and working loop.
 7. `docs/capabilities/`: the hub capability ledger index and specifications.
 
 Same-PR ledger rule: any pull request that starts, updates, or lands a capability or contract change updates `docs/capabilities/index.json`, the owning spec's `Evidence` and `Changes` sections, `docs/CHANGELOG.md`, and touched contract `Changes` sections in the same PR.
@@ -33,7 +35,7 @@ Every capability carries one of four labels, and the label must be true:
 
 - No credentials, tokens, account names, personal handles, hostnames, IP addresses, port numbers, container names, cluster names, or network topologies in any committed file.
 - No binary assets. The extension gate in `sources.json` is structural: keep it closed.
-- No invented product names. The product is `vivarium`; its systems are `seed`, `capillary`, `myosotis`, `aestivation`, `drosera`, `trellis`, and `bloom`; the plain-named siblings are `docs` and `videsign`.
+- No invented product names. The product is `vivarium`; its systems are `seed`, `capillary`, `myosotis`, `aestivation`, `drosera`, `trellis`, and `bloom`; the plain-named support repositories are `docs` and `videsign`.
 - Runtime dependencies: none. A dependency proposal is an architecture decision first.
 
 ## Verification cycle
@@ -51,7 +53,7 @@ Sentence-case subjects, imperative mood, one concern per commit. Sync commits co
 
 ## Stay in this province
 
-This repository is documentation: the owned family pages, and the sync that carries every member's own pages verbatim. It is not retrieval (capillary), memory (myosotis), testing (trellis), tooling (drosera), planning (aestivation), the contract floor (seed), or the workspace people open (bloom). The hub reads public repositories; it never edits a sibling from this checkout.
+This repository is documentation: the owned cross-system pages, and the sync that carries each repository's own pages verbatim. It is not retrieval (capillary), memory (myosotis), testing (trellis), tooling (drosera), planning (aestivation), the contract floor (seed), or the workspace people open (bloom). The hub reads public repositories; it never edits another system from this checkout.
 
 ## Where the others live
 
@@ -66,7 +68,7 @@ This repository is documentation: the owned family pages, and the sync that carr
 | The team workspace a person opens | `bloom` |
 | The design canon | `videsign` |
 
-The naming law is capillary's `docs/family.md`.
+The naming law is capillary's `docs/systems.md`.
 
 ## Skills
 
@@ -74,7 +76,7 @@ This file is the working method. A skill adds instructions and grants nothing. D
 
 ## Agents
 
-One working method lives here. Do not add a roster, and do not edit a sibling from this checkout.
+One working method lives here. Do not add a roster, and do not edit another system from this checkout.
 
 ## Research corpora
 

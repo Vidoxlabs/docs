@@ -1,8 +1,8 @@
-# Family development roadmap
+# Development roadmap
 
 Dates are not promised; milestones land when their tests land.
 
-This roadmap organizes family capabilities (`CAP-01` through `CAP-19`) across horizons (`Now`, `Next`, `Later`) and maps Bloom's terminal and workspace delivery phases (`P1` through `P6`) onto shared milestones (`M0` through `M9`). No item here implies shipped code until its claim label (`implemented` or `observed`) and test receipts are on record in the owning repository.
+This roadmap organizes system capabilities (`CAP-01` through `CAP-22`, as the catalog grows) across horizons (`Now`, `Next`, `Later`) and maps Bloom's terminal and workspace delivery phases (`P1` through `P6`) onto shared milestones (`M0` through `M9`). No item here implies shipped code until its claim label (`implemented` or `observed`) and test receipts are on record in the owning repository.
 
 ## Horizons and milestones
 
@@ -18,7 +18,7 @@ This roadmap organizes family capabilities (`CAP-01` through `CAP-19`) across ho
 
 | Milestone | Title | CLI phase | Depends on | Capabilities | Notes |
 | --- | --- | --- | --- | --- | --- |
-| `M3` | Composition | `P3` | `M2` | `CAP-05` (`bloom` and `trellis` slices), `CAP-06.1`, `CAP-07`, `CAP-08`, `CAP-09`, `CAP-11` | Adds owner-gate decision record (`CAP-06.1`, including plan-digest binding), wires packer into `bloom` and `trellis` (`CAP-05.5` to `CAP-05.7`), plan review/approval loop (`CAP-07`), seat orchestration (`CAP-08`), run guards (`CAP-09`), and memory integration (`CAP-11`). Seat role IDs as a fixed roster are superseded (`D12b`); the `CAP-08` rewrite starts in bloom#18. Pending owner ruling, with the review default taken, on experience-only receipts (`D11`) and `CAP-06.1` at `M3` (`D14`). |
+| `M3` | Composition | `P3` | `M2` | `CAP-05` (`bloom` and `trellis` slices), `CAP-06.1`, `CAP-07`, `CAP-08`, `CAP-09`, `CAP-11`, `CAP-20`, `CAP-21`, `CAP-22` | Adds the user-created agent definition and the autonomy policy record (`CAP-20` to `CAP-22`, registered in the catalog), first-run setup in the terminal, owner-gate decision record (`CAP-06.1`, including plan-digest binding), wires packer into `bloom` and `trellis` (`CAP-05.5` to `CAP-05.7`), plan review/approval loop (`CAP-07`), seat orchestration (`CAP-08`), run guards (`CAP-09`), and memory integration (`CAP-11`). Seat role IDs as a fixed roster are superseded (`D12b`); the `CAP-08` rewrite starts in bloom#18. Pending owner ruling, with the review default taken, on experience-only receipts (`D11`) and `CAP-06.1` at `M3` (`D14`). |
 | `M4` | Renderer, trace, approvals | `P4` | `M2`, `M3` (`CAP-06.1`) | `CAP-06` (`CAP-06.2` to `CAP-06.4`), `CAP-10`, `CAP-16` | Completes deferred tool-call approval pauses, face metadata, and approval UX (`CAP-06.2` to `CAP-06.4`), append-only trace and renderer views (`CAP-10`), and provider conformance and model profiles (`CAP-16`). Pending owner ruling, with the review default taken, on renderer without a third-party TUI library (`D12c`). |
 | `M5` | Eval smoke | `P5` | `M4` | `CAP-14` (smoke slice) | Ships initial deterministic evaluation dataset, `seed` model test doubles, and `bloom` smoke eval command (`CAP-14.1`, `CAP-14.2`). |
 | `M6` | Quickstart | `P6` | `M3`, `M4`, `M5` | none new | End-to-end documentation, onboarding walkthrough, and stability polish over landed `P1` to `P5` work. |
