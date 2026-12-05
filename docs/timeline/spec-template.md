@@ -19,7 +19,7 @@ Every lead capability spec in `<lead-repo>/docs/capabilities/CAP-NN-<slug>.md` u
 
 ## Why
 
-Explain the problem being solved and why the capability belongs in the family stack at this boundary.
+Explain the problem being solved and why the capability belongs in the systems stack at this boundary.
 
 ## What it does
 
@@ -55,9 +55,9 @@ Ordered list of slices (`CAP-NN.1`, `CAP-NN.2`, ...), naming the owning reposito
 
 Explicit boundaries stating what this capability does not build or claim.
 
-## Family rules and conflicts
+## Shared rules and conflicts
 
-Note how this capability honors stack boundaries, claim discipline, zero-dependency rules, and any cross-repo tensions.
+Note how this capability honors stack boundaries, claim discipline, zero-dependency rules, and any cross-repository tensions.
 
 ## Open owner decisions
 

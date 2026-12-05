@@ -1,8 +1,8 @@
-# Family glossary
+# Shared glossary
 
-This glossary establishes shared terminology for public timeline specifications, contracts, and capability ledgers. For naming rules across the botanic product family, see [seed's docs/lexicon.md](https://github.com/Vidoxlabs/seed/blob/main/docs/lexicon.md) and [capillary's docs/family.md](https://github.com/Vidoxlabs/capillary/blob/main/docs/family.md).
+This glossary establishes shared terminology for public timeline specifications, contracts, and capability ledgers. For naming rules across the botanic product systems, see [seed's docs/lexicon.md](https://github.com/Vidoxlabs/seed/blob/main/docs/lexicon.md) and [capillary's docs/systems.md](https://github.com/Vidoxlabs/capillary/blob/main/docs/systems.md).
 
-## Generalized family and role terms
+## Generalized system and role terms
 
 Public repositories use only two naming forms: proper nouns for the public repositories (`seed`, `capillary`, `myosotis`, `aestivation`, `drosera`, `trellis`, `bloom`, `docs`, `videsign`) and generalized role terms for concepts and roles:
 
@@ -27,7 +27,7 @@ Public repositories use only two naming forms: proper nouns for the public repos
 
 ## Timeline and harness terms
 
-- **`capability`**: A tracked unit of family behavior (`CAP-01` to `CAP-19`) with one lead repository, optional touched repositories, an acceptance specification, and ordered slices.
+- **`capability`**: A tracked unit of system behavior (`CAP-01` to `CAP-22`) with one lead repository, optional touched repositories, an acceptance specification, and ordered slices.
 - **`ledger`**: The capability status table in [docs/timeline/ledger.md](timeline/ledger.md) backed by [docs/timeline/capabilities.json](timeline/capabilities.json) and each repository's `docs/capabilities/index.json`.
 - **`milestone`**: A numbered delivery checkpoint (`M0` to `M9`) grouping capabilities that ship together when their tests land.
 - **`horizon`**: Planning bucket for milestones and capabilities: `now` (`M0` to `M2`), `next` (`M3` to `M6`), or `later` (`M7` to `M9`).

@@ -1,6 +1,6 @@
 # Agent working guide
 
-This guide defines the working loop for any code or documentation agent implementing a capability slice across the Vidoxlabs family repositories.
+This guide defines the working loop for any code or documentation agent implementing a capability slice across the Vidoxlabs repositories.
 
 ## Working loop (steps 1 to 9)
 
@@ -18,7 +18,7 @@ This guide defines the working loop for any code or documentation agent implemen
    - Validate all JSON files and verify every tool ID in `index.json` and spec tables parses cleanly under `seed`'s `parseToolId` and `drosera`'s `toolFace`.
    - Run both public hygiene greps over `git diff origin/main...HEAD -U0` (forbidden hosts/handles/secrets/paths/kinship terms and zero em-dashes) plus any task-supplied private-needles check.
 7. **Open a pull request**: Push the slice branch and open a pull request against `main` for safety and code review. Include test counts, hygiene results, and ledger updates in the PR description.
-8. **Respect cross-repository ordering**: Land lead-repository contract and interface slices before downstream touching repositories consume them, following the pinned commit or version rules of the consuming repository. Never edit a sibling repository from another repository's branch.
+8. **Respect cross-repository ordering**: Land lead-repository contract and interface slices before downstream touching repositories consume them, following the pinned commit or version rules of the consuming repository. Never edit another system repository from a different repository's branch.
 9. **Backfill squash SHA on next touch**: GitHub squash-merge commits receive their final SHA only upon merge. Do not rewrite merged history; record the full 40-character merged squash SHA in `commits[]` in `docs/capabilities/index.json` and in the spec's `Changes` section on the next touch to that repository.
 
 ## Owner questions
@@ -58,4 +58,4 @@ Every entry in `docs/capabilities/index.json` and `docs/timeline/ledger.md` uses
 - **Zero new runtime dependencies**: Every public repository ships zero runtime dependencies unless an owner-accepted ADR explicitly authorizes an exception (`bloom` pins only `seed`).
 - **No network tests**: `npm test` must run completely offline and deterministically using recorded fixtures or injected test doubles.
 - **Claim discipline**: Never label a capability `implemented` without passing tests in `npm test`, and never label it `observed` without dated runtime receipts on record.
-- **Public hygiene**: Keep YAML, em-dashes, handles, package scopes, colons followed directly by digits, secret-like key identifiers, addresses, local filesystem paths, kinship nouns, persona names, and outside framework names out of committed files and pull request descriptions. The family package scope is allowed in `package.json` and import lines.
+- **Public hygiene**: Keep YAML, em-dashes, handles, package scopes, colons followed directly by digits, secret-like key identifiers, addresses, local filesystem paths, kinship nouns, persona names, and outside framework names out of committed files and pull request descriptions. The organization package scope is allowed in `package.json` and import lines.
