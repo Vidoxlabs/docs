@@ -10,8 +10,8 @@ This index is written by the sync run. Each repository below is copied verbatim 
 | [aestivation](https://github.com/Vidoxlabs/aestivation) | `de803ba` | 2026-11-29 | 12 |
 | [drosera](https://github.com/Vidoxlabs/drosera) | `aacc589` | 2026-11-30 | 14 |
 | [trellis](https://github.com/Vidoxlabs/trellis) | `654bc61` | 2026-11-30 | 22 |
-| [bloom](https://github.com/Vidoxlabs/bloom) | `26ba597` | 2026-11-30 | 23 |
-| [vivarium](https://github.com/Vidoxlabs/vivarium) | `cd41e78` | 2026-11-30 | 21 |
-| [videsign](https://github.com/Vidoxlabs/videsign) | `08f6660` | 2026-11-28 | 3 |
+| [bloom](https://github.com/Vidoxlabs/bloom) | `baa3f70` | 2026-12-05 | 24 |
+| [vivarium](https://github.com/Vidoxlabs/vivarium) | `7cde571` | 2026-12-05 | 21 |
+| [videsign](https://github.com/Vidoxlabs/videsign) | `5c21174` | 2026-12-05 | 3 |
 
-Run: 2026-11-30T06:12:20.230Z
+Run: 2026-12-05T08:23:12.507Z

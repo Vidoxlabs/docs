@@ -30,6 +30,7 @@ Earlier history lives in git history and [docs/architecture.md](architecture.md)
 
 ### Changed
 
+- Pin `@vidoxlabs/seed` (`3acc358`) and `@vidoxlabs/drosera` (`aacc589`) to their current `main` commits, so the umbrella's pin bump agrees with what Bloom imports: one commit ahead of each old pin, refreshing that repository's own agent files only, with no exported API or runtime contract change; `package-lock.json` updated to match (CAP-04, bloom#43).
 - Pin `@vidoxlabs/seed` (`147837b`) and `@vidoxlabs/drosera` (`1b49e5f`) to their current `main` commits (plain-wording updates only, no exported API or runtime contract change), with `package-lock.json` updated to match (CAP-04, bloom#37).
 - Move the drosera pin to the commit the umbrella pins, so the two agree: one commit ahead of the old pin, changing that repository's own agent context only and no exported face; the suite and the smoke pass at the new pin (CAP-04, bloom#27).
 - Close the credential-store review findings: the provider name setup asks for fits the closed shape the config reader accepts (a name outside it is refused with the reason and asked again, and never written or keyed), the credential-store offer appears only where the platform has an adapter (elsewhere the own-key route names an environment variable and says so), and `bloom doctor` reports the key by route kind (an environment setting by presence, a store reference through the adapter, no store on a platform without one), reading presence only; the level-5 standing-rule case runs fixture executables the test writes itself, so the suite no longer depends on how Node and npm are installed (CAP-22, bloom#26).
@@ -39,6 +40,7 @@ Earlier history lives in git history and [docs/architecture.md](architecture.md)
 
 ### Fixed
 
+- Refuse git options outside a per-subcommand allowlist, any command argument that names a `.git` path, and node options that write files, so a read-looking git command can no longer write repository metadata (CAP-04, bloom#19).
 - Open first-run setup (`SETUP_INCOMPLETE`) when a leftover cloud provider is present and setup has not completed a local-model route (including unfinished or non-runnable subscription setups), while keeping `EGRESS_REFUSED` for completed local-model setups configured with a cloud provider (CAP-22, bloom#29).
 - Show the web setup welcome once. Submitting an answer appends its new lines, and reloading the page restores the full transcript (CAP-22, bloom#29).
 - Resume model configuration after a web setup reload and keep the current choices available when an answer is rejected, and close web first-run test stores and HTTP servers before deleting temp directories on Windows (CAP-22, bloom#29).

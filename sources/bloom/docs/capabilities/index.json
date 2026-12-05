@@ -142,14 +142,17 @@
         "bloom#5",
         "bloom#8",
         "bloom#9",
-        "bloom#32"
+        "bloom#19",
+        "bloom#32",
+        "bloom#43"
       ],
       "commits": [],
       "adr": [
-        "docs/adr/0002-family-peer-imports.md"
+        "docs/adr/0002-family-peer-imports.md",
+        "docs/adr/0003-git-write-refusal-research-exception.md"
       ],
       "decision": null,
-      "updated": "2026-11-29"
+      "updated": "2026-12-04"
     },
     {
       "id": "CAP-05",

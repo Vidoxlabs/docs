@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T06:12:20.230Z",
+  "generatedAt": "2026-12-05T08:23:12.507Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -551,8 +551,8 @@
     },
     "bloom": {
       "name": "bloom",
-      "head": "26ba597aaa3e0fa2f4069000b87a5b8df7d065ec",
-      "syncedAt": "2026-11-30T03:42:20.908Z",
+      "head": "baa3f70f5902618c9e024956165266e06b92b89b",
+      "syncedAt": "2026-12-05T08:23:10.653Z",
       "files": [
         {
           "path": "README.md",
@@ -561,13 +561,13 @@
         },
         {
           "path": "docs/CHANGELOG.md",
-          "sha256": "2a269406f7e2878bd589ca2486651960c27d700c1d5d60f605cd009386b31c33",
-          "bytes": 8855
+          "sha256": "50d8d3d63da42151c1976e6bb7ac722918f230de5da84364fc742e9d56d355d5",
+          "bytes": 9440
         },
         {
           "path": "docs/adr/0002-family-peer-imports.md",
-          "sha256": "84d512c0549edd7e7d19a607530edbe5fb5aae7bda7970b51e64ca0404adddf9",
-          "bytes": 790
+          "sha256": "5f01105659c9c21cdce24ebb07396b5c3c1a33392dabd9dd7116d8c31adf08ab",
+          "bytes": 1308
         },
         {
           "path": "docs/adr/0003-chat-first-workspace.md",
@@ -575,9 +575,14 @@
           "bytes": 2024
         },
         {
+          "path": "docs/adr/0003-git-write-refusal-research-exception.md",
+          "sha256": "9206ca7f73f3f750ca8d00cebdc6b6bbd1f3e3b65a01ffd591176fe560e83065",
+          "bytes": 4663
+        },
+        {
           "path": "docs/adr/README.md",
-          "sha256": "704b658475d265da6d53bc10b592ddb0c6716316d54b02d8101ad66fd91ad65c",
-          "bytes": 678
+          "sha256": "e16d84cece4568e2367a8c6768b5c106678ab66f7234a91c47bd9bb4afa4d418",
+          "bytes": 679
         },
         {
           "path": "docs/architecture.md",
@@ -606,23 +611,23 @@
         },
         {
           "path": "docs/capabilities/CAP-04-workspace-tools-coding-loop.md",
-          "sha256": "6e0754c2f689a8876e6ad620e40c3d732890955e077c9283699dd76a819ab231",
-          "bytes": 16866
+          "sha256": "9a52ffe1f6361be7f38016ac5732747fcfb5e430efde48335be03c3195be9224",
+          "bytes": 17758
         },
         {
           "path": "docs/capabilities/CAP-08-seat-orchestration.md",
-          "sha256": "82316a3daffcf5d909ea25dabfa3ae7bd87ce295cbaf973aedb02a68d61102df",
-          "bytes": 6916
+          "sha256": "2d9d66c4dd71ec0a20fb95603cfeca9d80222973a46603447114b5a162218277",
+          "bytes": 7506
         },
         {
           "path": "docs/capabilities/CAP-10-trace-observability.md",
-          "sha256": "1832e1b12e50763da845526e89fe7c656371a608924c388c51311106a45e6e2d",
-          "bytes": 6001
+          "sha256": "9949055df26b4fb6e3d625842b90bffeb90e3a7adcb6a41612592eab54ff7caa",
+          "bytes": 6201
         },
         {
           "path": "docs/capabilities/CAP-14-eval-harness.md",
-          "sha256": "14ffb8a98fc603f85abacd55383ec28e077c0e315d346e945f297e74c7b834bf",
-          "bytes": 6459
+          "sha256": "3d4b9396f34bda85e30e4d95045e765db21b4087908e49805d71501e6c69cf0d",
+          "bytes": 6607
         },
         {
           "path": "docs/capabilities/CAP-15-research-flow.md",
@@ -641,8 +646,8 @@
         },
         {
           "path": "docs/capabilities/index.json",
-          "sha256": "54e211b8c4131c607436d21300d2fb7ebea7e8559df5cfedf60f758201d32bf5",
-          "bytes": 18209
+          "sha256": "c465923038e80e4d343152d854edc6f1e0a4e0bc75ad2c1299dc8a307b308793",
+          "bytes": 18314
         },
         {
           "path": "docs/live-test.md",
@@ -673,18 +678,18 @@
     },
     "videsign": {
       "name": "videsign",
-      "head": "08f6660841fd9c239eda0064638d99d1740b53cb",
-      "syncedAt": "2026-11-28T00:36:06.615Z",
+      "head": "5c2117467cab44d87c0a495f5c75c4751c39c788",
+      "syncedAt": "2026-12-05T08:23:12.491Z",
       "files": [
         {
           "path": "DESIGN.md",
-          "sha256": "fa7329ae7d613f9f268f1e4be9a30e6110682974eadbad0b26defe20c29229a5",
-          "bytes": 63281
+          "sha256": "313c6c158af09553259ac1da001091d9525e7f8fb9443f6d7d813b2526f7e991",
+          "bytes": 70325
         },
         {
           "path": "README.md",
-          "sha256": "12ba8addd2f9358c2b37a173c968268b36bc6255942dbb9eaf697e77dec209f3",
-          "bytes": 9755
+          "sha256": "035dd5494f34a6b3908a5db41c44c8ae39b768f43d5531c6e87d0a15d0de94cc",
+          "bytes": 10679
         },
         {
           "path": "docs/superpowers/plans/2026-11-18-memory-field.md",
@@ -695,8 +700,8 @@
     },
     "vivarium": {
       "name": "vivarium",
-      "head": "cd41e7876600b19d1441358cac383f0f75f60ed1",
-      "syncedAt": "2026-11-30T05:12:20.224Z",
+      "head": "7cde5714a5dbb378437b595c32005f9d0e0d0924",
+      "syncedAt": "2026-12-05T08:23:10.849Z",
       "files": [
         {
           "path": "AGENTS.md",
@@ -705,7 +710,7 @@
         },
         {
           "path": "README.md",
-          "sha256": "7beed58a86b98ace8a2f21afc9a0fb5f6ae93aaf757ae11111da819e6182627a",
+          "sha256": "c1ac876453186c154e4f7457cac68cfdcda9a3b10fe5da549feac66162ea5008",
           "bytes": 9504
         },
         {
@@ -730,8 +735,8 @@
         },
         {
           "path": "docs/adr/0005-web-app-context-routes.md",
-          "sha256": "6a1cca7252c251c6d6271cbf4e97ed2e1ee531e619b84e757ae1b8f096e24354",
-          "bytes": 3642
+          "sha256": "fe04021a126b39d77691ee31dd97d452817616664392704d7ad0e97f231c5d66",
+          "bytes": 4397
         },
         {
           "path": "docs/adr/0006-chat-first-onboarding.md",
@@ -740,8 +745,8 @@
         },
         {
           "path": "docs/adr/README.md",
-          "sha256": "1c7e8dd772d70e214325b90fe4b61424de650470d35a8e95534f676c5a547895",
-          "bytes": 1759
+          "sha256": "58a6f42683a10694b3bb7565a5219d31658f354d0b949f7dcf2505ed6bd90720",
+          "bytes": 1817
         },
         {
           "path": "docs/adr/template.md",
@@ -750,8 +755,8 @@
         },
         {
           "path": "docs/docs-timeline.md",
-          "sha256": "c44e61f81454987751ee6902aa0676a3f9649c96472e5e0d42afae64ccc00176",
-          "bytes": 6988
+          "sha256": "025f6077d63abda7564791135272bb5021388044e1836e90a3a02f38dde74d2a",
+          "bytes": 7409
         },
         {
           "path": "docs/operability.md",
@@ -795,7 +800,7 @@
         },
         {
           "path": "docs/system-map.md",
-          "sha256": "c9754f6db7f30c3fa09e58645056b1ab5ccb0d740ade4129b327cfe497fd4127",
+          "sha256": "66cd997131cfa4f8de943794610b5bcf9df8735b4fa93f43c2cb6e36634d04ad",
           "bytes": 2462
         },
         {
