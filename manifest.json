@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T17:28:40.933Z",
+  "generatedAt": "2026-12-22T06:36:23.785Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -678,18 +678,18 @@
     },
     "videsign": {
       "name": "videsign",
-      "head": "cee4d621ee2eb4903bd5b587ac05466f8c96f698",
-      "syncedAt": "2026-12-05T17:28:40.917Z",
+      "head": "0bbf4ae52f92380f0cdd1aa3e95d6ee2699080e1",
+      "syncedAt": "2026-12-22T06:36:23.773Z",
       "files": [
         {
           "path": "DESIGN.md",
-          "sha256": "313c6c158af09553259ac1da001091d9525e7f8fb9443f6d7d813b2526f7e991",
-          "bytes": 70325
+          "sha256": "ea4430867b16cec0554a533bcc3490e5ff22bb343e4979c673ae27b4a2c7f5b1",
+          "bytes": 76201
         },
         {
           "path": "README.md",
-          "sha256": "035dd5494f34a6b3908a5db41c44c8ae39b768f43d5531c6e87d0a15d0de94cc",
-          "bytes": 10679
+          "sha256": "b449acfeec858f0ab77455e7727c00d15664f4335e9475ab1567ff76a4d4e0d9",
+          "bytes": 13536
         },
         {
           "path": "docs/superpowers/plans/2026-11-18-memory-field.md",
