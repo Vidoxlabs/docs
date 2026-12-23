@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T06:36:23.785Z",
+  "generatedAt": "2026-12-23T01:17:07.286Z",
   "sources": {
     "seed": {
       "name": "seed",
@@ -678,8 +678,8 @@
     },
     "videsign": {
       "name": "videsign",
-      "head": "0bbf4ae52f92380f0cdd1aa3e95d6ee2699080e1",
-      "syncedAt": "2026-12-22T06:36:23.773Z",
+      "head": "ee5936c4cc0e3f1899267a16fc972a0bed59c42a",
+      "syncedAt": "2026-12-23T01:17:07.268Z",
       "files": [
         {
           "path": "DESIGN.md",
