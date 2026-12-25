@@ -12,6 +12,6 @@ This index is written by the sync run. Each repository below is copied verbatim 
 | [trellis](https://github.com/Vidoxlabs/trellis) | `654bc61` | 2026-11-30 | 22 |
 | [bloom](https://github.com/Vidoxlabs/bloom) | `baa3f70` | 2026-12-05 | 24 |
 | [vivarium](https://github.com/Vidoxlabs/vivarium) | `7cde571` | 2026-12-05 | 21 |
-| [videsign](https://github.com/Vidoxlabs/videsign) | `775340c` | 2026-12-24 | 3 |
+| [videsign](https://github.com/Vidoxlabs/videsign) | `a171ec1` | 2026-12-25 | 3 |
 
-Run: 2026-12-24T16:24:24.075Z
+Run: 2026-12-25T16:29:33.021Z
